@@ -1,0 +1,177 @@
+{
+  "01": {
+    "Badgam": "Budgam",
+    "Bandipura": "Bandipora",
+    "Baramula": "Baramulla",
+    "Punch": "Poonch",
+    "Rajauri": "Rajouri",
+    "Riasi": "Reasi",
+    "Shupiyan": "Shopian"
+  },
+  "02": {
+    "Bil>Spur": "Bilaspur",
+    "Ham|Rpur": "Hamirpur",
+    "K>Ngra": "Kangra",
+    "Lahul & Spiti": "Lahaul And Spiti"
+  },
+  "03": {
+    "Firozpur": "Ferozepur",
+    "Sas Nagar (Sahibzada Ajit Singh Nagar)": "S.A.S Nagar"
+  },
+  "05": {
+    "B>Geshwar": "Bageshwar",
+    "Champ>Wat": "Champawat",
+    "Dehrad@N": "Dehradun",
+    "Haridw>R": "Haridwar",
+    "Nainit>L": "Nainital",
+    "Pauri Garhw>L": "Pauri Garhwal",
+    "Pithor>Garh": "Pithoragarh",
+    "Rudrapray>G": "Rudraprayag",
+    "Tehri Garhw>L": "Tehri Garhwal",
+    "Uttark>Shi": "Uttarkashi"
+  },
+  "06": {
+    "Charki Dadri": "Charkhi Dadri"
+  },
+  "08": {
+    "Chittaurgarh": "Chittorgarh",
+    "Dhaulpur": "Dholpur",
+    "Jalor": "Jalore",
+    "Jhunjhunun": "Jhunjhunu"
+  },
+  "10": {
+    "Purba Champaran": "Purbi Champaran"
+  },
+  "12": {
+    ">Nj>W": "Anjaw",
+    "Ch>Ngl>Ng": "Changlang",
+    "Dib>Ng Valley": "Dibang Valley",
+    "Lower Dib>Ng Valley": "Lower Dibang Valley",
+    "Tir>P": "Tirap"
+  },
+  "14": {
+    "Kamjang": "Kamjong"
+  },
+  "15": {
+    "Saiha": "Siaha"
+  },
+  "16": {
+    "Gomti": "Gomati"
+  },
+  "17": {
+    "East G>Ro Hills": "East Garo Hills",
+    "East Kh>Si Hills": "East Khasi Hills",
+    "North G>Ro Hills": "North Garo Hills",
+    "South G>Ro Hills": "South Garo Hills",
+    "South West G>Ro Hills": "South West Garo Hills",
+    "South West Kh>Si Hills": "South West Khasi Hills",
+    "West G>Ro Hills": "West Garo Hills"
+  },
+  "18": {
+    "Darang": "Darrang",
+    "Kamrup Rural": "Kamrup",
+    "Sibsagar": "Sivasagar",
+    "South Salmara\r\n": "South Salmara Mancachar",
+    "West Karbi Anaglong": "West Karbi Anglong"
+  },
+  "19": {
+    ">L|Pur Du>R": "Alipurduar",
+    "B>Nkura": "Bankura",
+    "B|Rbh@M": "Birbhum",
+    "D>Rjiling": "Darjeeling",
+    "Dakshin Din>Jpur": "Dakshin Dinajpur",
+    "H>Ora": "Howrah",
+    "Hugli": "Hooghly",
+    "Jalp>Iguri": "Jalpaiguri",
+    "K>Limpong": "Kalimpong",
+    "Koch Bih>R": "Cooch Behar",
+    "M>Ldah": "Malda",
+    "Murshid>B>D": "Murshidabad",
+    "North Twenty-Four Parganas": "North 24 Parganas",
+    "Paschim Barddham>N": "Paschim Bardhaman",
+    "Paschim Medin|Pur": "Paschim Medinipur",
+    "Purba Barddham>N": "Purba Bardhaman",
+    "Purba Medin|Pur": "Purba Medinipur",
+    "Puruliya": "Purulia",
+    "Uttar Din>Jpur": "Uttar Dinajpur"
+  },
+  "20": {
+    "East Singhbhum": "East Singhbum",
+    "Sahibganj": "Sahebganj"
+  },
+  "21": {
+    "Anugul": "Anugola",
+    "Balasore": "Baleshwar",
+    "Bargarh": "Baragada",
+    "Cuttack": "Kataka",
+    "Deogarh": "Debagada",
+    "Jagatsinghpur": "Jagatsinghapur",
+    "Jajapur": "Jajpur",
+    "Kandhamal": "Kandhamala",
+    "Kendrapara": "Kendrapada",
+    "Keonjhar (Kendujhar)": "Kendujhar",
+    "Nabarangapur": "Nabarangpur",
+    "Nayagarh": "Nayagada",
+    "Nuaparha": "Nuapada",
+    "Rayagarha": "Rayagada",
+    "Sundargarh": "Sundaragada"
+  },
+  "22": {
+    "Baloda Bazar": "Balodabazar-Bhatapara",
+    "Balrampur": "Balrampur-Ramanujganj",
+    "Dakshin Bastar Dantewara": "Dakshin Bastar Dantewada",
+    "Kawardha (Kabirdham)": "Kabeerdham",
+    "Khairgarh-Chhuikhadan-Gandai": "Khairagarh-Chhuikhadan-Gandai",
+    "Manendragarh-Chirmiri-Bharatpur": "Manendragarh-Chirmiri-Bharatpur(M C B)",
+    "Mohla-Manpur-Ambagarh Chowki": "Mohla-Manpur-Ambagarh Chouki"
+  },
+  "23": {
+    "Khandwa": "Khandwa (East Nimar)",
+    "Khargone": "Khargone (West Nimar)"
+  },
+  "24": {
+    "Ahmadabad": "Ahmedabad"
+  },
+  "28": {
+    "Alluri Sitarama Raju": "Alluri Sitharama Raju",
+    "Y.S.R.": "Y.S.R. Kadapa"
+  },
+  "29": {
+    "B<Galkot": "Bagalkote",
+    "B\\Dar": "Bidar",
+    "Ball<Ri": "Ballari",
+    "Belag<Vi": "Belagavi",
+    "Bengal#Ru (Rural)": "Bengaluru Rural",
+    "Bengal#Ru (Urban)": "Bengaluru Urban",
+    "Ch<Mar<Janagara": "Chamarajanagar",
+    "Chikkaball<Pura": "Chikkaballapura",
+    "Chikkamagal#Ru": "Chikkamagaluru",
+    "D<Vanagere": "Davanagere",
+    "Dh<Rw<D": "Dharwad",
+    "H<Ssan": "Hassan",
+    "H<Veri": "Haveri",
+    "Kol<Ra": "Kolar",
+    "Mys#Ru": "Mysuru",
+    "R<Managara": "Bengaluru South",
+    "Raich#R": "Raichur",
+    "Tumak#Ru": "Tumakuru",
+    "Y<Dgir": "Yadgir"
+  },
+  "31": {
+    "Lakshadweep": "Lakshadweep District"
+  },
+  "33": {
+    "Thoothukudi": "Thoothukkudi",
+    "Tiruvallur": "Thiruvallur"
+  },
+  "36": {
+    "Jagtial": "Jagitial",
+    "Jangaon": "Jangoan",
+    "Jayashankar Bhupalpalli": "Jayashankar Bhupalapally",
+    "Kumuram Bheem": "Kumuram Bheem Asifabad",
+    "Mahbubnagar": "Mahabubnagar"
+  },
+  "37": {
+    "Leh": "Leh Ladakh"
+  }
+}

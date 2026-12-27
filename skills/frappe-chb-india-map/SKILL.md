@@ -6,6 +6,8 @@ license: MIT
 
 # Frappe CHB — India drill-down map
 
+**LGD v2.** Use two-digit state and three-digit district strings. Resolve unpadded block LGD codes within that parent pair via data/lgd/crosswalk.csv. Pass the resulting block_shape_id to the renderer unchanged. Exclude unassigned keys and show unmapped totals. Pin all layers to the same version.
+
 Self-contained skill for a 3-level (State → District → CD Block) choropleth inside a Frappe Workspace Custom HTML Block. Distilled from a production mGrant deployment; see `../../data/` for the canonical TopoJSON dataset used by all three skills in this repo.
 
 ## When to use
@@ -41,7 +43,7 @@ Ask these one at a time via AskUserQuestion. Do not assume defaults.
 - **Label-match rule.** The CHB name you pick must match the label used when adding to the Workspace, else the child-table sync drops it.
 - **Leaflet, not D3.** Canvas-accelerated rendering (`preferCanvas: true`) for 6,803 block polygons. D3-geo crashes on blocks at block level.
 - **No localStorage / sessionStorage.** Frappe's desk sandboxes may strip them; keep all state in closures.
-- **Preet Vihar caveat.** One Delhi block has null `district_lgd` — either hardcode override to East Delhi (`0174`) or filter out.
+- **Missing codes.** Exclude null district keys from joins and drill-down. Keep unresolved totals separate. Never guess a parent.
 - **en-IN formatting.** `Intl.NumberFormat('en-IN')` + ₹ Cr/L post-processing. Never `en-US`.
 - **Style field populated.** The CHB's Style field must have at least one rule or the block renders blank.
 - **One shared canvas renderer, never per-layer.** `preferCanvas: true` on the map instance gives you a single shared renderer — rely on it. **Never call `L.canvas()` as a factory per layer** (e.g. `L.geoJSON(..., {renderer: L.canvas()})`) — each call creates a new `<canvas>` DOM element stacked on top in the overlay pane, and pointer events hit the topmost canvas first. If a decorative overlay (e.g. faded parent-state outline while drilling) swallows clicks on the layer below, you've stacked renderers. The fix is either to pass no `renderer` option at all (so Leaflet reuses the map's default) or to hold exactly one `const sharedRenderer = L.canvas()` at map init and pass it explicitly to every layer. See REFERENCE.md §5 for the failure signature.

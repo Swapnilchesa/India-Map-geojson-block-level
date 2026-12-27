@@ -54,7 +54,7 @@ Per level, pick any subset. Every chosen key MUST appear in `map_metrics` respon
 | State fills but clicks don't drill | Label ≠ CHB name | Rename CHB to match Workspace label; save Workspace |
 | Blocks render un-styled | `preferCanvas` false | `L.map(el, {preferCanvas: true})` |
 | Numbers show as `1,000,000` | `en-US` locale | `new Intl.NumberFormat('en-IN')` |
-| Preet Vihar block disappears on district drill | Null `district_lgd` in source | Filter `f.properties.district_lgd != null` or hardcode `0174` |
+| Unresolved district | No matching LGD district | Skip null keys and report the gap |
 | Wire bytes 5.7 MB for blocks | `.topojson` extension | Rename `.topojson` → `.json` (jsDelivr/CF gzip by MIME) or fix nginx `gzip_types` |
 | State changes but KPI card empty | `HOVER_FIELDS` keys missing from API response | Audit `map_metrics` return dict vs. `HOVER_FIELDS` config |
 | Map vanishes after Workspace save | CHB child-table sync dropped widget | Re-add via Edit → Custom HTML Block; confirm label match |

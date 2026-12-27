@@ -11,10 +11,10 @@ let
         {"date_sanctioned", type date}
     }),
     PadState = Table.TransformColumns(Typed, {
-        {"state_lgd", each Text.PadStart(_ ?? "", 2, "0"), type text}
+        {"state_lgd", each if _ = null or Text.Trim(_) = "" then null else Text.PadStart(Text.Trim(_), 2, "0"), type text}
     }),
     PadDistrict = Table.TransformColumns(PadState, {
-        {"district_lgd", each if _ = null then null else Text.PadStart(_, 4, "0"), type text}
+        {"district_lgd", each if _ = null or Text.Trim(_) = "" then null else Text.PadStart(Text.Trim(_), 3, "0"), type text}
     })
 in
     PadDistrict
