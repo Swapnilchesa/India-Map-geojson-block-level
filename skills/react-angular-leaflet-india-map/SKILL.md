@@ -6,6 +6,8 @@ license: MIT
 
 # React / Angular + Leaflet — India drill-down map component
 
+**LGD v2.** Use two-digit state and three-digit district strings. Resolve unpadded block LGD codes within that parent pair via data/lgd/crosswalk.csv. Pass the resulting block_shape_id to the renderer unchanged. Exclude unassigned keys and show unmapped totals. Pin all layers to the same version.
+
 Drop-in component that renders a 3-level India choropleth (State → District → CD Block) in any React or Angular app. Canvas-accelerated via Leaflet's `preferCanvas`; loads 36/780/6,803-feature TopoJSON from this repo's `/data/topo/` (or jsDelivr).
 
 ## When to use
@@ -45,7 +47,7 @@ Drop-in component that renders a 3-level India choropleth (State → District �
 - **en-IN currency.** `Intl.NumberFormat('en-IN')` + `₹ Cr/L` post-processing.
 - **No localStorage for drill state.** Keep drill level in component state; parent can persist if needed.
 - **Tree-shake TopoJSON loader.** `import { feature } from 'topojson-client'` — don't bundle the full `topojson`.
-- **Preet Vihar caveat** — filter null district_lgd or hardcode `0174`.
+- **Missing codes.** Exclude null district keys from joins and drill-down. Keep unresolved totals separate. Never guess a parent.
 - **Dispose on unmount.** `map.remove()` in the cleanup; `ngOnDestroy` in Angular. Otherwise memory leaks after route changes.
 
 ## Phase 3 — Files to produce

@@ -85,7 +85,7 @@ export class IndiaDrillMapComponent implements AfterViewInit, OnDestroy {
     const rows = await this.fetchRows(c.level, c);
     const topo = this.topoCache[topoName];
     let gj: any = topoFeature(topo, topo.objects[topoName]);
-    if (c.level === "state")    gj.features = gj.features.filter((f: any) => f.properties.state_lgd === c.state_lgd);
+    if (c.level === "state")    gj.features = gj.features.filter((f: any) => f.properties.district_lgd != null && f.properties.state_lgd === c.state_lgd);
     if (c.level === "district") gj.features = gj.features.filter((f: any) => f.properties.state_lgd === c.state_lgd && f.properties.district_lgd === c.district_lgd);
 
     const byKey: Record<string, MapRow> = Object.fromEntries(rows.map(r => [r.key, r]));

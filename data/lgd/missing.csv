@@ -1,0 +1,2942 @@
+state_lgd,district_lgd,block_lgd,lgd_name
+01,001,1,Achabal
+01,001,11,Shahabad
+01,001,2,Breng
+01,001,3,Dachnipora
+01,001,6,Khoveripora
+01,001,6712,Qazigund (Partly)
+01,001,6861,Anantnag
+01,001,7020,Bijibehara
+01,001,7021,Chathergul
+01,001,7022,Hiller Shahabad
+01,001,7032,Vessu
+01,001,7033,Verinag
+01,001,7036,Sagam
+01,002,14,Badgam
+01,002,15,Beerwah
+01,002,17,Khag
+01,002,19,Nagam
+01,002,20,Narbal
+01,002,6915,Parnewa
+01,002,6916,Sukhnag Hard Panzoo
+01,002,6917,Waterhail
+01,002,6918,Pakherpora
+01,002,6919,Charisharief
+01,002,6920,Surasyar
+01,002,6921,Soibugh
+01,002,6922,Rathsun
+01,002,6923,S K Pora
+01,003,26,Kunzer
+01,003,27,Pattan
+01,003,28,Rafiabad
+01,003,29,Rohama
+01,003,30,Singhpora
+01,003,33,Tangmarag
+01,003,36,Zaingeer
+01,003,7006,Bijhama
+01,003,7007,Chandil Wangam
+01,003,7008,Hardaboora
+01,003,7009,Kandi Rafiabad
+01,003,7010,Khaipora
+01,003,7011,Lalpora
+01,003,7012,Nadihal
+01,003,7013,Narwah
+01,003,7014,Noorkah
+01,003,7015,Paranpeela
+01,003,7016,Sangrama
+01,003,7017,Sherabad Khore
+01,003,7018,Tujjar Sharief
+01,003,7019,Wailoo
+01,004,37,Assar
+01,004,40,Bhagwah
+01,004,41,Bhalessa(Gandoh)
+01,004,45,Gundana
+01,004,6983,Kastigarh
+01,004,6984,Khellani
+01,004,6986,Kahara
+01,004,6988,Dali Udhyanpur
+01,004,6989,Changa
+01,004,6990,Jakyas
+01,004,6991,Chilli Pingal
+01,005,59,Dansal
+01,005,63,R.S.Pura
+01,005,65,Satwari
+01,005,6863,Bhalwal Brahmana
+01,005,6866,Samwan
+01,005,6868,Mandal Phallain
+01,005,6980,Pragwal
+01,005,6981,Mathwar
+01,005,7037,Miran Sahib
+01,007,6968,Duggain
+01,007,6969,Baggan
+01,007,6970,Bhoond
+01,007,6972,Dhar Mahanpur
+01,007,6973,Mandli
+01,007,6974,Nagrota Gujroo
+01,007,6975,Keerian Gangyal
+01,007,75,Barnoti
+01,007,78,Duggan
+01,008,6993,Meliyal
+01,008,6994,Reddi Chowkibal
+01,008,6995,Qadirabad
+01,008,6997,Nutnoosa
+01,008,6998,Hayhama
+01,008,7000,Tarathpora
+01,008,7001,Magam
+01,008,7003,Mawar Kalamabad
+01,008,7004,Qaziabad Supernagama
+01,008,83,Kalarooch
+01,008,87,Rajwar
+01,008,89,Sogam
+01,008,90,Tangdar
+01,008,91,Teetwal
+01,008,93,Wavoora
+01,010,101,Bufliaz
+01,010,104,Poonch
+01,010,6963,Nangali Sahib Sain Baba
+01,010,6964,Sathra
+01,010,6965,Loran
+01,010,6967,Lassana
+01,011,106,Kakapora
+01,011,108,Pampore
+01,011,109,Pulwama
+01,011,6896,Newa
+01,011,6897,Litter
+01,011,6898,Aripal
+01,011,6899,Dadsara
+01,011,6900,Shadimarg
+01,011,7088,Ichegoza
+01,012,112,Budhal
+01,012,113,Darhal
+01,012,118,Sunderbani
+01,012,6539,Thana Mandi
+01,012,6701,Doongi
+01,012,6953,Budhal New
+01,012,6954,Khawas
+01,012,6955,Panjgrian
+01,012,6957,Moughla
+01,012,6958,Seri
+01,012,6959,Dhangri
+01,012,6961,Lamberi
+01,012,6962,Planger
+01,013,122,Srinagar
+01,013,6875,Harwan Rural Area Dara
+01,013,6876,Khanmoh
+01,013,7087,Qamarwari
+01,014,125,Dudu
+01,014,126,Ghordi
+01,014,130,Panchari
+01,014,6924,Jaganoo
+01,014,6925,Khoon
+01,014,6926,Kulwanta
+01,014,6927,Latti
+01,014,6929,Narsoo
+01,014,6930,Chanunta Dalsar
+01,014,6931,Parli Dhar
+01,014,6932,Sewna
+01,014,6933,Tikri
+01,620,46,Inderwal
+01,620,51,Padder
+01,620,55,Warwan
+01,620,6901,Palmar
+01,620,6902,Trigam
+01,620,6903,Thakraie
+01,620,6904,Bunjwah
+01,621,38,Banihal
+01,621,53,Ramsoo
+01,621,6948,Ukhral
+01,621,6949,Sangaldan
+01,621,6950,Gundi Dharam
+01,621,6951,Gandhri
+01,621,6952,Khari
+01,622,5,D.H. Pora
+01,622,6889,Kund
+01,622,6890,Manzgam
+01,622,6891,Frisal
+01,622,6892,Pombay
+01,622,6893,Behibag
+01,622,6894,D K Marg
+01,622,7,Kulgam
+01,622,8,Pahloo
+01,622,9,Qaimoh
+01,623,32,Sumbal
+01,623,6908,Aloosa
+01,623,6909,Bonkoot
+01,623,6910,Arin
+01,623,6911,Naidkhay
+01,623,6912,Ganstan
+01,623,6913,Nowgam
+01,623,6914,Baktoor
+01,624,62,Purmandal
+01,624,6934,Nud
+01,624,6935,Sumb
+01,624,7051,Bari Brahmana
+01,625,110,Shopian
+01,625,6877,Keller
+01,625,6878,Kanji Ullar
+01,625,6879,Ramnagri
+01,625,6880,Imamsahib
+01,625,6881,Kaprin
+01,625,6882,Chitragam
+01,625,6883,Zainpora
+01,625,6884,Harman
+01,626,119,Ganderbal
+01,626,120,Kangan
+01,626,121,Lar
+01,626,6546,Wakoora
+01,626,6885,Sherpathri
+01,626,6886,Safapora
+01,626,6887,Gund
+01,627,123,Arnas
+01,627,6938,Bamagh
+01,627,6940,Panthal
+01,627,6942,Jig Bagli
+01,627,6944,Gulab Garh
+02,015,136,Jhandutta
+02,015,7089,Shree Naina Devi
+02,016,138,Bhatiyat
+02,016,139,Bharmour
+02,016,141,Mehla
+02,016,143,Salooni
+02,016,144,Tissa
+02,017,145,Bamsan
+02,017,147,Bijhari
+02,017,150,Sujanpur Tira
+02,018,153,Dehra
+02,018,157,Lambagaon
+02,018,163,Rait
+02,018,6504,Dharamshala
+02,018,7496,Badoh
+02,018,7561,Surani
+02,019,167,Pooh
+02,020,168,Anni
+02,020,171,Naggar
+02,020,7507,Bhunter
+02,021,173,Lahaul
+02,022,176,Gohar
+02,022,177,Chauntra
+02,022,179,Drang
+02,022,180,Gopalpur
+02,022,182,Mandi Sadar
+02,022,183,Seraj
+02,022,7490,Dhanotu
+02,022,7494,Churag
+02,023,185,Basantpur
+02,023,186,Chhohara
+02,023,187,Chopal
+02,023,189,Mashobra
+02,023,190,Narkanda
+02,023,7481,Totu
+02,024,198,Sangrah
+02,024,199,Shillai
+02,024,7493,Tilordhar
+02,025,200,Dharampur
+02,025,7560,Patta
+03,027,212,Chogawan
+03,027,215,Harshe Chhina
+03,027,216,Jandiala Guru
+03,027,218,Majitha-1
+03,027,221,Rayya
+03,027,223,Tarsikka
+03,027,225,Verka
+03,027,6621,Attari
+03,027,7562,Ramdas
+03,027,7607,Majitha-2
+03,028,227,Bhagta Bhaika
+03,028,229,Nathana
+03,028,230,Phul
+03,028,231,Rampura
+03,028,232,Sangat
+03,028,7333,Goniana
+03,029,235,Kot Kapura
+03,030,238,Khamano
+03,030,239,Khera
+03,030,240,Sirhind
+03,031,244,Ghall Khurd
+03,031,248,Makhu
+03,031,249,Mamdot
+03,032,254,Dhariwal
+03,032,257,Dorangla
+03,032,258,Fatehgarh Churian
+03,032,260,Kahnuwan
+03,032,264,Qadian
+03,032,265,Sri Hargobindpur
+03,033,267,Bhunga
+03,033,268,Dasuya
+03,033,270,Hajipur
+03,033,271,Hoshiarpur-I
+03,033,272,Hoshiarpur-Ii
+03,033,273,Mahilpur
+03,033,275,Talwara
+03,033,276,Tanda
+03,034,277,Adampur
+03,034,278,Bhogpur
+03,034,279,Jalandhar - West
+03,034,280,Jalandhar-East
+03,034,281,Lohian
+03,034,283,Nurmahal
+03,034,285,Rurka Kalan
+03,034,6906,Mehatpur
+03,035,287,Fattu Dhinga At Dhilwan
+03,035,289,Nadala
+03,036,292,Dehlon
+03,036,293,Doraha
+03,036,296,Ludhiana-1
+03,036,297,Ludhiana-2
+03,036,298,Machhiwara
+03,036,299,Pakhowal
+03,036,302,Mullanpur
+03,036,303,Sudhar
+03,036,7085,Maloud
+03,036,7625,Koom Kalan
+03,037,304,Bhikhi
+03,037,306,Jhunir
+03,038,310,Kot-Ise-Khan
+03,038,311,Moga-I
+03,038,7608,Dharmkot
+03,039,315,Lambi
+03,039,317,Sri Muktsar Sahib
+03,040,318,Aur
+03,040,322,Saroya
+03,041,323,Bhuner Heri
+03,041,325,Ghanaur
+03,041,331,Sanour
+03,041,7337,Shambu Kalan
+03,041,7479,Patiala Rural
+03,042,337,Nurpur Bedi
+03,043,340,Andana
+03,043,344,Lehragaga
+03,043,349,Sherpur
+03,043,7624,Chhajli
+03,043,7626,Sunam Udham Singh Wala-2 At Sangrur
+03,605,346,Mehal Kalan
+03,605,348,Sehna
+03,608,335,Majri
+03,608,7486,Mohali
+03,609,211,Bhikhi Wind-13
+03,609,213,Chohla Sahib-8
+03,609,214,Gandiwind-9
+03,609,217,Khadur-Sahib-10
+03,609,219,Naushehra Pannuan-11
+03,609,220,Patti-14
+03,609,222,Tarn Taran-12
+03,609,224,Valtoha-15
+03,609,7609,Nagoke
+03,651,247,Khuian Sarwar
+03,651,6735,Arniwala Shiekh Subhan
+03,662,251,Bamial
+03,662,262,Narot Jaimal Singh
+03,662,266,Sujanpur
+03,662,6779,Gharota
+03,737,339,Malerkotla (Head Quarter)
+03,737,345,Amargarh
+05,045,352,Bhaisiya Chhana
+05,045,353,Bhikiyasain
+05,045,355,Dhauladevi
+05,045,357,Hawalbag
+05,045,358,Lamgara
+05,045,360,Syaldey
+05,045,361,Takula
+05,045,362,Tarikhet
+05,046,364,Garur
+05,046,365,Kapkote
+05,047,366,Dasholi
+05,047,369,Ghat
+05,049,382,Raipur
+05,049,383,Sahaspur
+05,050,385,Bahadrabad
+05,050,387,Khanpur
+05,051,392,Bhimtal
+05,051,395,Kotabag
+05,052,399,Bironkhal
+05,052,400,Duggada
+05,052,401,Dwarikhal
+05,052,402,Ekeshwar
+05,052,403,Kaljikhal
+05,052,404,Khirsu
+05,052,405,Kot
+05,052,406,Nainidanda
+05,052,407,Pabau
+05,052,409,Pokhra
+05,052,410,Rikhnikhal
+05,052,411,Thalisain
+05,052,413,Zahrikhal
+05,053,418,Kanalichina
+05,053,419,Munakot
+05,053,420,Munsyari
+05,054,422,Augustmuni
+05,055,425,Bhilangna
+05,055,426,Chamba
+05,055,427,Deoprayag
+05,055,428,Jakhnidhar
+05,055,429,Jaunpur
+05,055,433,Thauldhar
+05,057,445,Naugaon
+05,057,446,Purola
+06,058,447,Ambala-I
+06,058,448,Ambala-Ii
+06,058,451,Saha
+06,058,452,Shahzadpur
+06,059,455,Behal
+06,059,459,Kairu
+06,060,7093,Tigaon
+06,061,469,Bhattu Kalan
+06,061,470,Bhuna
+06,061,472,Jakhal
+06,061,7094,Nagpur
+06,063,485,Agroha
+06,063,489,Hisar-I
+06,063,490,Hisar-Ii
+06,063,492,Uklana
+06,064,496,Matannail
+06,064,497,Salhawas
+06,064,7357,Machhrauli
+06,065,502,Pillukhera
+06,065,7096,Ujhana
+06,066,508,Pundri
+06,066,509,Rajound
+06,066,510,Siwan
+06,066,7097,Dhand
+06,067,512,Gharaunda (Part)
+06,067,516,Nissing
+06,067,7098,Munak
+06,067,7099,Kunjpura
+06,067,7495,Chirao
+06,068,517,Babain
+06,068,6733,Ismailabad
+06,068,7100,Pipli
+06,069,522,Ateli Nangal
+06,069,525,Nangal Chaudhry
+06,069,6731,Sihma
+06,069,6776,Nizampur
+06,069,6777,Satnali
+06,070,527,Barwala
+06,070,528,Morni
+06,070,529,Pinjore
+06,071,533,Madlauda
+06,071,7023,Sanauli Khurd
+06,072,537,Jatusana
+06,072,538,Khol At Rewari
+06,072,539,Nahar
+06,072,7104,Dahina
+06,072,7358,Dharuhera
+06,073,542,Lakhan Majra
+06,074,546,Baragudha
+06,074,550,Odhan
+06,075,555,Kathura
+06,075,557,Mundlana
+06,075,558,Rai
+06,075,6778,Murthal
+06,076,563,Saraswati Nagar
+06,076,565,Sadaura (Part)
+06,076,7105,Partap Nagar
+06,604,478,Nagina
+06,604,7101,Indri
+06,604,7102,Pingwan
+06,619,465,Hassanpur
+06,619,6734,Prithla
+06,619,7103,Badoli
+06,701,7092,Charkhi Dadri
+06,701,7106,Baund
+06,701,7107,Jhojhu
+06,792,,Hansi
+06,792,487,Hansi-I
+06,792,488,Hansi-Ii
+06,792,491,Narnaund
+07,794,,Outer North
+07,795,,Old Delhi
+07,796,,Central North
+08,086,570,Kishangarh Silora
+08,086,572,Pisangan
+08,086,573,Srinagar
+08,086,7382,Ajmer Rural
+08,086,7641,Badlya
+08,087,579,Laxmangarh
+08,087,587,Umren
+08,087,7391,Malkheda
+08,087,7636,Mubarikpur
+08,087,7710,Kherli-Sonkhar
+08,088,6822,Gangar Talai
+08,088,6827,Arthuna
+08,088,6828,Talwara
+08,088,7547,Chhoti Sarwa
+08,088,7634,Doongara Chota
+08,088,7638,Naharpura
+08,088,7639,Saredi Badi
+08,089,596,Anta
+08,089,598,Baran (Full)
+08,089,7635,Kelvada
+08,089,7637,Nahargrah
+08,090,605,Baytoo
+08,090,6844,Dhanau
+08,090,7472,Panyla Kla
+08,090,7473,Fagliya
+08,090,7474,Aadel
+08,090,7475,Barmer Rural
+08,090,7631,Leelsar
+08,090,7632,Dugaro Ka Tala
+08,090,7633,Bhiyad
+08,090,7640,Batadoo
+08,090,7642,Bishala
+08,090,7711,Mangta
+08,091,618,Sewar
+08,091,7402,Uchain
+08,092,630,Suwana
+08,092,7646,Pholiya Kalan
+08,092,7649,Khajoori
+08,092,7712,Shambhugarh
+08,093,7063,Panchoo
+08,093,7424,Bajju Khalsa
+08,093,7551,Hadan
+08,093,7644,Jasrasar
+08,093,7647,Redee
+08,093,7648,Runiya Hq Bikaner
+08,093,7724,Beethnok
+08,094,7651,Dablana
+08,094,7652,Khatkad
+08,094,7653,Lakheri
+08,095,644,Bhainsrorgarh
+08,095,647,Chittorgarh
+08,096,7667,Sardarshahar Purav
+08,096,7668,Churu Uttar
+08,096,7669,Bhanipura
+08,096,7673,Chandgothi
+08,096,7709,Bhaleri (Hq Taranagar)
+08,097,660,Bandikui
+08,097,7436,Baijupada
+08,097,7439,Sikandara
+08,097,7553,Mandaawar
+08,097,7655,Manoharpur Khedla
+08,097,7657,Shivsinghpura
+08,098,6871,Saipau
+08,099,6837,Galiyakoat
+08,099,6838,Dovada
+08,099,7549,Gamdi Ahara
+08,099,7554,Paldeval
+08,099,7654,Bhandari
+08,099,7656,Padwa
+08,100,7658,Shri Ganganagar Dakshin
+08,100,7662,Rajiyasar
+08,101,6616,Tibbi
+08,101,7661,Rajpura 8 Bhd
+08,101,7663,Pallu
+08,101,7664,Hanumangarh Junction
+08,102,6820,Jalsu
+08,102,688,Govindgarh
+08,102,690,Jhotwara
+08,102,693,Sambhar
+08,102,7440,Andhi
+08,102,7442,Jobner
+08,102,7446,Tunga
+08,102,7447,Madhorajpura
+08,102,7659,Rampura Dabdi
+08,102,7716,Amarsar
+08,103,698,Khuhdi
+08,103,699,Sankra
+08,103,7451,Mohangarh
+08,103,7452,Nachana
+08,103,7665,Ramdevra Hq Pokaran
+08,103,7666,Rajmathai Hq Phalsund
+08,103,7718,Ramgad
+08,104,702,Jalore
+08,104,7453,Bagoda
+08,104,7454,Sarnau
+08,104,7672,Bhadrajun
+08,104,7679,Sarwana
+08,104,7681,Ummedabad
+08,104,7719,Bhadroona
+08,105,6845,Bhawani Mandi
+08,105,708,Dag
+08,105,712,Pirawa (Sunel)
+08,106,713,Alsisar
+08,106,716,Jhunjhunu
+08,106,7455,Mandawa
+08,106,7456,Pilani
+08,106,7457,Singhana
+08,106,7670,Babai
+08,106,7675,Gothra
+08,106,7717,Gudhagaudji
+08,107,6718,Bawadi
+08,107,6831,Sekhala
+08,107,6852,Peepad Sahar
+08,107,726,Mandor
+08,107,7459,Chamu
+08,107,7460,Dhawa
+08,107,7462,Keru
+08,107,7676,Hatundi
+08,107,7678,Saamrau
+08,107,7682,Ummednagar
+08,107,7683,Aasop
+08,107,7686,Jhanwar Hq Pal Road
+08,107,7687,Kaparda
+08,107,7690,Salwakhurd
+08,107,7722,Aagolai
+08,107,7723,Chaba
+08,108,732,Nadauti
+08,108,7405,Sri Mahaveer Ji
+08,108,7671,Balghat
+08,108,7677,Kudgaon
+08,108,7680,Sherpur-Suroth
+08,109,735,Itawa
+08,109,736,Khairabad
+08,109,739,Sultanpur
+08,109,7674,Chechat
+08,110,6857,Khinvsar
+08,110,7383,Bherunda
+08,110,7684,Deh
+08,110,7689,Merta Road-Gotan
+08,110,7691,Panchori
+08,110,7693,Shree Balaji-Alai
+08,111,7512,Bagari
+08,111,754,Kharchi(Mar.Jun)
+08,111,757,Rani Station
+08,112,621,Banera
+08,112,624,Kotri
+08,112,626,Mandalgarh
+08,112,6819,Bijoliya
+08,112,7419,Badnor
+08,112,7463,Delwada
+08,112,7713,Charbhuja Hq Gadhbore
+08,113,7694,Vazeerpur
+08,113,770,Gangapur City
+08,114,6856,Patan
+08,114,7469,Ajeetgarh
+08,114,7470,Nechwa
+08,114,7471,Palsana
+08,114,7695,Khachariyawas
+08,114,7701,Balaran
+08,114,7703,Dhod Gramin
+08,114,7708,Ramgarh Shekhawati
+08,114,776,Khandela
+08,114,779,Piprali
+08,115,7702,Bhawri
+08,115,7705,Mandar
+08,115,7720,Kalandri
+08,116,566,Arain
+08,116,7696,Pachewar
+08,116,788,Newai
+08,117,6849,Sayra
+08,117,6850,Phalasiya
+08,117,6851,Rishbhdeo
+08,117,7114,Kurabad
+08,117,7386,Nayagaon
+08,117,7548,Devla
+08,117,7552,Ghasa
+08,117,7700,Sulaav
+08,117,7704,Klyanpur
+08,117,7706,Nai
+08,117,7707,Ogana
+08,117,792,Bargaon
+08,117,793,Bhinder
+08,629,7466,Dalot
+08,629,7467,Dhamotar
+08,629,7468,Suhagpura
+08,767,616,Nagar Pahari
+08,768,6859,Molasar
+08,768,7714,Itawa Bamaniya
+08,768,7715,Pilwa
+08,770,7698,Tapukada
+08,770,7699,Tatarpur
+08,772,7458,Aau
+08,772,7461,Ghantiyali
+08,772,7692,Setrawa
+08,772,7697,Peelwa
+08,774,568,Jawaja
+08,774,571,Masooda
+08,774,7643,Narbadkheda
+08,774,7650,Raas
+08,775,603,Baltora
+08,775,607,Dhorimanna
+08,775,6825,Kalyanpur
+08,775,6830,Patodi
+08,775,6839,Gira
+08,775,6842,Gudhamalani
+08,775,7725,Padru
+08,777,7113,Jhallara
+08,777,7385,Jaisamand
+08,777,7685,Geengla
+08,782,6821,Paota
+08,782,7688,Maid Kundala
+09,118,803,Achhnera
+09,118,804,Akola
+09,118,806,Barauli Ahir
+09,118,807,Bichpuri
+09,118,810,Fatehpur Sikri
+09,118,811,Jagner
+09,118,812,Jaitpur Kalan
+09,118,813,Khandauli
+09,118,815,Pinahat
+09,118,816,Saiyan
+09,118,817,Shamsabad
+09,119,818,Akrabad
+09,119,820,Bijauli
+09,119,821,Chandaus
+09,119,822,Dhanipur
+09,119,823,Gangiri
+09,119,824,Gonda
+09,119,826,Jawan Sikanderpur
+09,119,828,Lodha
+09,119,829,Tappal
+09,120,7359,Bhagwatpur
+09,120,7360,Sahson
+09,120,7361,Sringverpur Dham
+09,120,830,Bahadurpur
+09,120,831,Bahria
+09,120,832,Chaka
+09,120,833,Dhanupur
+09,120,835,Holagarh
+09,120,836,Jasra
+09,120,838,Kaudhiyara
+09,120,839,Kaurihar
+09,120,841,Manda
+09,120,842,Mauaima
+09,120,845,Pratappur
+09,120,846,Saidabad
+09,120,847,Shankargarh
+09,120,849,Uruwan
+09,121,851,Baskhari
+09,121,853,Bhiyawan
+09,121,854,Jahangir Ganj
+09,121,856,Katehari
+09,121,857,Ram Nagar
+09,122,859,Achchalda
+09,122,862,Bhagyanagar
+09,122,864,Erwa Katra
+09,122,865,Sahar
+09,123,866,Ahiraula
+09,123,867,Atraulia
+09,123,868,Azmatgarh
+09,123,869,Bilariyaganj
+09,123,870,Haraiya
+09,123,871,Jahanaganj
+09,123,872,Koilsa
+09,123,874,Mahrajganj
+09,123,877,Mirzapur
+09,123,878,Mohammadpur
+09,123,879,Palhana
+09,123,880,Palhani
+09,123,881,Pawai
+09,123,883,Rani Ki Sarai
+09,123,884,Sathiyaon
+09,123,885,Tahbarpur
+09,123,886,Tarwa
+09,123,887,Thekma
+09,124,890,Binauli
+09,124,891,Chhaprauli
+09,124,892,Khekra
+09,124,893,Pilana
+09,125,894,Balaha
+09,125,895,Chitaura
+09,125,896,Huzoorpur
+09,125,897,Jarwal
+09,125,898,Kaisarganj
+09,125,900,Mihinpurwa
+09,125,901,Nawabganj
+09,125,902,Phakharpur
+09,125,904,Risia
+09,125,905,Shivpur
+09,125,906,Tejwapur
+09,125,907,Visheshwarganj
+09,126,910,Belhari
+09,126,911,Beruarbari
+09,126,912,Chilkahar
+09,126,913,Dubhar
+09,126,914,Garwar
+09,126,915,Hanumanganj
+09,126,916,Maniar
+09,126,917,Murlichhapra
+09,126,918,Nagra
+09,126,919,Navanagar
+09,126,920,Pandah
+09,126,922,Reoti
+09,126,923,Siar
+09,126,924,Sohanv
+09,127,926,Gaindas Bujurg
+09,127,927,Gaisri
+09,127,928,Harriya Satgharwa
+09,127,929,Pachpedwa
+09,127,930,Rehera Bazaar
+09,127,931,Shriduttganj
+09,128,935,Badokhar Khurd
+09,128,936,Bisanda
+09,128,937,Jaspura
+09,128,938,Kamasin
+09,128,939,Mahuva
+09,128,941,Tindwari
+09,129,942,Bani Kodar
+09,129,943,Banki
+09,129,944,Dariyabad
+09,129,945,Dewa
+09,129,947,Haidargarh
+09,129,948,Harakh
+09,129,949,Masauli
+09,129,951,Nindaura
+09,129,952,Puredalai
+09,129,955,Sidhaur
+09,129,957,Suratganj
+09,129,958,Trivediganj
+09,130,959,Aalampur Jafarabad
+09,130,961,Bhadpura
+09,130,962,Bhojipura
+09,130,963,Bhuta
+09,130,964,Bithiri Chainpur
+09,130,965,Damkhauda
+09,130,967,Fatehganj West
+09,130,968,Kyara
+09,130,969,Majhgawan
+09,130,970,Mirganj
+09,130,972,Ramnagar
+09,130,973,Shergarh
+09,131,974,Bahadurpur
+09,131,975,Bankati
+09,131,977,Dubauliya
+09,131,978,Gaur
+09,131,980,Kaptanganj
+09,131,981,Kudaraha
+09,131,982,Paras Rampur
+09,131,983,Ramnagar
+09,131,984,Rudauli
+09,131,985,Saltaua Gopal Pur
+09,131,986,Sau Ghat
+09,131,987,Vikram Jot
+09,132,988,Afzalgarh
+09,132,989,Budhanpur Seohara
+09,132,991,Haldaur(Khari Jhalu)
+09,132,992,Jalilpur
+09,132,993,Kiratpur
+09,132,994,Kotwali
+09,132,995,Mohammedpur Deomal
+09,132,997,Nehtaur
+09,132,998,Noorpur
+09,133,1000,Asafpur
+09,133,1002,Dahgavan
+09,133,1005,Islamnagar
+09,133,1006,Jagat
+09,133,1008,Mion
+09,133,1009,Qadar Chowk
+09,133,1012,Salarpur
+09,133,1013,Samrer
+09,133,1014,Ujhani
+09,133,1015,Usawan
+09,133,1016,Wazirganj
+09,133,999,Ambiapur
+09,134,1017,Agauta
+09,134,1019,Araniya
+09,134,1020,Bhawan Bahadur Nagar
+09,134,1022,Danpur
+09,134,1023,Dibai
+09,134,1024,Gulaothi
+09,134,1025,Jahangirabad
+09,134,1027,Lakhaothi
+09,134,1028,Pahasu
+09,134,1031,Syana
+09,134,1032,Unchagaon
+09,135,1033,Berahani
+09,135,1034,Chahniya
+09,135,1035,Chakiya
+09,135,1037,Dhanapur
+09,135,1039,Niyamatabad
+09,135,1040,Sahabganj
+09,136,1045,Pahari
+09,136,1046,Ramnagar
+09,137,1047,Baitalpur
+09,137,1048,Bankata
+09,137,1050,Bhagalpur
+09,137,1051,Bhaluani
+09,137,1052,Bhatni
+09,137,1054,Deoria Sadar
+09,137,1055,Desai Deoria
+09,137,1056,Gauri Bazar
+09,137,1057,Lar
+09,137,1058,Pathar Dewa
+09,137,1059,Rampur Karkhana
+09,137,1062,Tarkalua
+09,138,1065,Awagarh
+09,138,1067,Jaithara
+09,138,1070,Marehra
+09,138,1071,Nidhauli Kalan
+09,138,1074,Sakit
+09,138,1075,Shitalpur
+09,139,1078,Barhpura
+09,139,1079,Basrehar
+09,139,1083,Mahewa
+09,139,1084,Sefai
+09,140,1086,Amaniganj
+09,140,1088,Hariyangatanganj
+09,140,1089,Masodha
+09,140,1090,Mawai
+09,140,1091,Maya Bazar
+09,140,1093,Pura Bazar
+09,140,1095,Tarun
+09,141,1096,Barhpur
+09,141,1098,Kamalganj
+09,141,1099,Mohamdabad
+09,141,1100,Nawabganj
+09,141,1101,Rajepur
+09,141,1102,Shamsabad
+09,142,1103,Airayan
+09,142,1104,Amauli
+09,142,1105,Asothar
+09,142,1106,Bahua
+09,142,1107,Bhitaura
+09,142,1108,Devmai
+09,142,1109,Dhata
+09,142,1110,Haswa
+09,142,1111,Hathgaon
+09,142,1112,Khajuha
+09,142,1113,Malwan
+09,142,1114,Telyani
+09,142,1115,Vijayipur
+09,143,1116,Araon
+09,143,1117,Eka
+09,143,1119,Hathwant
+09,143,1121,Madanpur
+09,143,1122,Narkhi
+09,144,1125,Bisrakh
+09,145,1129,Bhojpur
+09,145,1134,Muradnagar
+09,145,1135,Rajapur
+09,146,1137,Bhadaura
+09,146,1138,Bhanwarkol
+09,146,1139,Devkali
+09,146,1142,Karanda
+09,146,1144,Manihari
+09,146,1145,Mardah
+09,146,1147,Revatipur
+09,146,1148,Sadat
+09,146,1150,Varachakwar
+09,146,1151,Virno
+09,147,1153,Babhanjot
+09,147,1154,Belsar
+09,147,1155,Chhapia
+09,147,1157,Haldharmau
+09,147,1158,Itiathok
+09,147,1159,Jhanjhari
+09,147,1160,Katra Bazar
+09,147,1162,Mujehana
+09,147,1163,Nawabganj
+09,147,1164,Pandri Kripal
+09,147,1165,Paraspur
+09,147,1166,Rupaideeh
+09,147,1168,Wazirganj
+09,148,1170,Barhalganj
+09,148,1171,Belghat
+09,148,1172,Bhathat
+09,148,1173,Brahmpur
+09,148,1175,Chargawan
+09,148,1176,Gagaha
+09,148,1178,Jangal Kaudia
+09,148,1179,Kauri Ram
+09,148,1181,Khorabar
+09,148,1182,Pali
+09,148,1183,Pipraich
+09,148,1184,Piprauli
+09,148,1185,Sahjanawa
+09,148,1186,Sardarnagar
+09,148,1187,Uruwa
+09,148,7480,Bharohiya
+09,149,1188,Gohand
+09,149,1189,Kurara
+09,149,1191,Muskara
+09,149,1194,Sumerpur
+09,150,1195,Ahirori
+09,150,1196,Bawan
+09,150,1197,Behendar
+09,150,1198,Bharawan
+09,150,1199,Bharkhani
+09,150,1201,Hariyawan
+09,150,1202,Harpalpur
+09,150,1203,Kachauna
+09,150,1204,Kothawan
+09,150,1205,Madhoganj
+09,150,1206,Mallawan
+09,150,1207,Pihani
+09,150,1208,Sandi
+09,150,1211,Sursa
+09,150,1212,Tandiyawan
+09,150,1213,Todarpur
+09,151,1214,Dakore
+09,151,1216,Kadaura
+09,151,1218,Kuthaund
+09,151,1220,Maheva
+09,151,1221,Nadigaon
+09,151,1222,Rampura
+09,152,1224,Baksha
+09,152,1225,Barasathi
+09,152,1226,Dharma Pur
+09,152,1227,Dobhi
+09,152,1228,Jalal Pur
+09,152,1229,Karanja Kala
+09,152,1231,Khuthan
+09,152,1232,Machchali Shahar
+09,152,1233,Maharaj Ganj
+09,152,1234,Mariyahu
+09,152,1235,Mufti Ganj
+09,152,1236,Mungra Badshah Pur
+09,152,1237,Ram Nagar
+09,152,1238,Ram Pur
+09,152,1240,Sikrara
+09,152,1241,Sirkoni
+09,152,1242,Suitha Kala
+09,152,1243,Sujan Ganj
+09,153,1244,Babina
+09,153,1245,Badagaon
+09,153,1246,Bamaur
+09,153,1247,Bangra
+09,153,1248,Chirgaon
+09,153,1249,Gursarai
+09,154,1254,Gajraula
+09,154,1255,Gangeshwari
+09,154,1257,Joya
+09,155,1259,Gughrapur
+09,155,1261,Jalalabad
+09,155,1263,Saurikh
+09,155,1264,Talgram
+09,155,1265,Umarda
+09,156,1267,Amrodha
+09,156,1269,Jhinjhak
+09,156,1271,Malasa
+09,156,1272,Rajpur
+09,156,1274,Sandalpur
+09,156,1275,Sarbankhera
+09,157,1276,Bhitargaon
+09,157,1278,Chaubeypur
+09,157,1280,Kakwan
+09,157,1281,Kalyanpur
+09,157,1282,Patara
+09,157,1283,Sarsol
+09,157,1284,Shivrajpur
+09,157,1285,Vidhunu
+09,158,1287,Kara
+09,158,1288,Kaushambi
+09,158,1290,Mooratganj
+09,158,1291,Nevada
+09,158,1292,Sarsawan
+09,159,1294,Bankeyganj
+09,159,1295,Behjam
+09,159,1296,Bijuwa
+09,159,1297,Dhaurhara
+09,159,1298,Isanagar
+09,159,1299,Kumbhigola
+09,159,1302,Mohammadi
+09,159,1303,Nakaha
+09,159,1306,Pasgawan
+09,159,1307,Phoolbehar
+09,159,1308,Ramia Behar
+09,160,1309,Dudhahi
+09,160,1310,Fazilnagar
+09,160,1312,Kaptainganj
+09,160,1313,Kasaya
+09,160,1315,Motichak
+09,160,1316,Nebua Naurangia
+09,160,1318,Ramkola
+09,160,1319,Seorahi
+09,160,1320,Sukrauli
+09,160,1322,Vishunpura
+09,161,1323,Bar
+09,161,1324,Birdha
+09,161,1325,Jakhaura
+09,161,1326,Mandawara
+09,161,1327,Mehroni
+09,162,1330,Chinhat
+09,162,1331,Gosaiganj
+09,162,1332,Kakori
+09,162,1333,Mal
+09,163,1337,Hasayan
+09,163,1339,Mursan
+09,163,1342,Sehpau
+09,164,1344,Bridgemanganj
+09,164,1345,Dhani
+09,164,1346,Ghughli
+09,164,1347,Lakshmipur
+09,164,1348,Mahrajganj
+09,164,1349,Mithaura
+09,164,1352,Paniyara
+09,164,1353,Partawal
+09,164,1355,Siswa
+09,165,1357,Jaitpur
+09,165,1358,Kabrai
+09,165,1359,Panwari
+09,166,1360,Barnahal
+09,166,1361,Bewar
+09,166,1363,Jageer
+09,166,1366,Kuraoli
+09,166,1368,Sultanganj
+09,167,1369,Baldeo
+09,167,1370,Chaumuha
+09,167,1372,Farah
+09,167,1376,Nandgaon
+09,167,1377,Nohjhil
+09,167,1378,Raya
+09,168,1379,Badraon
+09,168,1380,Dohri Ghat
+09,168,1381,Fatehpur Madaun
+09,168,1383,Kopaganj
+09,168,1384,Mohammadabad Gohana
+09,168,1385,Pardaha
+09,168,1386,Ranipur
+09,168,1387,Ratanpura
+09,169,1388,Daurala
+09,169,1389,Hastinapur
+09,169,1390,Janikhurd
+09,169,1391,Kharkhoda
+09,169,1392,Machra
+09,169,1393,Mawana Kalan
+09,169,1395,Parikshitgarh
+09,169,1396,Rajpura
+09,169,1397,Rohta
+09,169,1399,Sarurpur Khurd
+09,170,1400,Chhanvey
+09,170,1401,Hallia
+09,170,1402,Jamalpur
+09,170,1403,Kon
+09,170,1405,Majhawa
+09,170,1406,Nagar (City)
+09,170,1407,Narainpur
+09,170,1408,Pahari
+09,170,1409,Patehra
+09,170,1410,Rajgarh
+09,170,1411,Shikhar
+09,171,1415,Bhagatpur Tanda
+09,171,1417,Chhajlet
+09,171,1418,Dilari
+09,171,1419,Kundarki
+09,171,1421,Munda Pandey
+09,172,1425,Baghara
+09,172,1427,Charthawal
+09,172,1432,Morna
+09,172,1434,Purkaji
+09,172,1435,Shahpur
+09,173,1440,Barkhera
+09,173,1441,Bilsanda
+09,173,1443,Lalaurikhera
+09,173,1444,Marori
+09,174,1446,Aspur Deosara
+09,174,1447,Baba Belkharnath Dham
+09,174,1448,Babaganj
+09,174,1449,Bihar
+09,174,1450,Gaura
+09,174,1451,Kalakankar
+09,174,1453,Lakshamanpur
+09,174,1455,Magraura
+09,174,1456,Mandhata
+09,174,1458,Pratapgarh (Sadar)
+09,174,1459,Rampur Sanramgarh
+09,174,1460,Sandwa Chandrika
+09,174,1461,Sangipur
+09,174,1462,Shivgarh
+09,175,1463,Amawan
+09,175,1464,Bachharawan
+09,175,1466,Chhatoh
+09,175,1468,Deenshah Gaura
+09,175,1469,Dih
+09,175,1470,Harchandpur
+09,175,1471,Jagatpur
+09,175,1472,Khiron
+09,175,1474,Mahrajganj
+09,175,1475,Rahi
+09,175,1476,Rohania
+09,175,1478,Sareni
+09,175,1479,Sataon
+09,175,1480,Shivgarh
+09,176,1485,Chamraon
+09,176,1487,Saidnagar
+09,177,1490,Ballia Kheri
+09,177,1492,Gangoh
+09,177,1493,Muzaffarabad
+09,177,1494,Nagal
+09,177,1496,Nanauta
+09,177,1497,Puwarka
+09,177,1499,Sadauli Qadeem
+09,177,1500,Sarsawan
+09,178,1501,Baghauli
+09,178,1502,Belhar Kala
+09,178,1503,Hainsar Bazar
+09,178,1506,Nath Nagar
+09,178,1507,Pauli
+09,178,1508,Santha
+09,178,1509,Semariyawan
+09,179,1510,Abhauli
+09,179,1513,Deegh
+09,179,1515,Suriyavan
+09,180,1516,Banda
+09,180,1517,Bhawal Khera
+09,180,1518,Dadrol
+09,180,1519,Jaitipur
+09,180,1522,Kanth
+09,180,1523,Khudaganj Katra
+09,180,1524,Khutar
+09,180,1525,Madnapur
+09,180,1526,Mirzapur
+09,180,1527,Nigohi
+09,180,1529,Sindhauli
+09,181,1531,Ekona
+09,181,1532,Gilaula
+09,181,1533,Hariharpur Rani
+09,181,1535,Sirsiya
+09,182,1537,Barhni
+09,182,1538,Bhanwapur
+09,182,1539,Birdpur
+09,182,1542,Jogia
+09,182,1543,Khesraha
+09,182,1544,Khuniyaon
+09,182,1545,Lotan
+09,182,1546,Mithwal
+09,182,1548,Shoharatgarh
+09,182,1549,Uska Bazar
+09,183,1550,Ailiya
+09,183,1551,Behta
+09,183,1553,Gondlamau
+09,183,1554,Hargaon
+09,183,1555,Kasmanda
+09,183,1556,Khairabad
+09,183,1558,Machhrehta
+09,183,1562,Pahala
+09,183,1563,Parsendi
+09,183,1564,Pisawan
+09,183,1565,Rampur Mathura
+09,183,1566,Reusa
+09,183,1567,Sakran
+09,184,1569,Babhani
+09,184,1570,Chatra
+09,184,1571,Chopan
+09,184,1574,Myorpur
+09,184,1575,Nagwa
+09,184,7380,Kone
+09,184,7381,Karma
+09,185,1577,Akhand Nagar
+09,185,1580,Bhadaiya
+09,185,1583,Dhanpatganj
+09,185,1584,Dostpur
+09,185,1585,Dubepur
+09,185,1591,Kurebhar
+09,185,1592,Kurwar
+09,185,1594,Motigarpur
+09,185,1596,P.P.Kamaicha
+09,185,6714,Karaudikala
+09,186,1600,Asoha
+09,186,1601,Auras
+09,186,1603,Bichhiya
+09,186,1605,Fatehpur Chaurasi
+09,186,1606,Ganj Moradabad
+09,186,1608,Hilauli
+09,186,1609,Mianganj
+09,186,1610,Nawabganj
+09,186,1613,Sikandarpur Karan
+09,186,1614,Sikandarpur Sarausi
+09,186,1615,Sumerpur
+09,187,1616,Arajiline
+09,187,1617,Baragaon
+09,187,1618,Chiraigaon
+09,187,1619,Cholapur
+09,187,1620,Harahua
+09,187,1621,Kashi Vidyapeeth
+09,187,1623,Sevapuri
+09,633,1064,Amanpur
+09,633,1066,Ganj Dundwara
+09,633,1076,Sidhpura
+09,633,1077,Soron
+09,640,1465,Bahadurpur
+09,640,1481,Singhpur
+09,640,1581,Bhadar
+09,640,1582,Bhetua
+09,640,1587,Jagdishpur
+09,640,1589,Jamo
+09,640,1597,Sangrampur
+09,640,1598,Shahgarh
+09,640,1599,Shukul Bazar
+09,659,1007,Junawai
+09,659,1010,Rajpura
+09,659,1412,Asmauli
+09,659,1413,Bahjoi
+09,659,1414,Baniyakhera
+09,659,1422,Panwasa
+09,660,1430,Kandhla
+09,660,1437,Thana Bhawan
+09,661,1136,Simbhawali
+10,188,1628,Kursakanta
+10,188,1632,Sikty
+10,190,1649,Chandan
+10,190,1651,Fullidumar
+10,191,1657,Ballia
+10,191,1663,Chhaurahi
+10,191,1665,Gadhpura
+10,191,1666,Khodawandpur
+10,191,1669,Nawkothi
+10,191,1671,Samho Akha Kurha
+10,193,1690,Ara
+10,194,1703,Brahmpur
+10,194,1707,Chougain
+10,195,1720,Gaurabauram
+10,195,1725,Keotirunway
+10,195,1728,Kusheswar Asthan East
+10,196,1734,Bankey Bazar
+10,196,1741,Gaya Town
+10,196,1745,Khizarsarai
+10,196,1749,Mohra
+10,196,1752,Sherghatty
+10,196,1754,Tekari
+10,197,1762,Kataiya
+10,197,1765,Panchdeori
+10,197,1766,Phulwariya
+10,197,1767,Sidhwaliya
+10,198,1772,Gidhor
+10,198,1777,Laxmipur
+10,203,1824,Kochadhaman
+10,204,1829,Channan
+10,205,1838,Gamhariya
+10,205,1839,Ghelarh
+10,205,1844,Purani
+10,205,1847,Udakishunganj
+10,206,1861,Laukaha (Khutauna)
+10,206,1864,Rahika
+10,207,1870,Bariyarpur
+10,207,1874,Munger Sadar
+10,207,1877,Tetiabambar
+10,208,1880,Bochahan
+10,208,1887,Motipur
+10,208,1888,Muraul
+10,208,1889,Mushahari
+10,209,1896,Biharsharif
+10,210,1918,Kawakole
+10,210,1919,Mescaur
+10,211,1928,Bagaha-I
+10,211,1929,Bagaha-Ii
+10,211,1938,Mainatand
+10,212,1946,Athamalgola
+10,212,1949,Belchchi
+10,212,1952,Daniyawan
+10,212,1954,Dinapur
+10,212,1956,Fatuha
+10,212,1961,Mokama
+10,212,1965,Patna Sadar
+10,212,7566,Patna Sadar - Patliputra
+10,212,7567,Patna Sadar - Patna City
+10,212,7568,Patna Sadar - Didarganj
+10,213,1971,Banjariya
+10,213,1974,Chawradano
+10,213,1975,Chiraiya
+10,213,1994,Tetariya
+10,214,2002,Dagraua
+10,214,2008,Rupouli
+10,215,2020,Nawhatta
+10,215,2024,Sanjhouli
+10,215,2027,Surajpura
+10,216,2029,Banma Itahari
+10,216,2035,Sattar Kattaiya
+10,216,2038,Sour Bazar
+10,217,2039,Bibhutipur
+10,218,2061,Chhapra
+10,218,2066,Isuapur
+10,218,2071,Marhaurah
+10,220,2085,Dumari Katsari
+10,220,2086,Piprahi
+10,220,2089,Tariyani
+10,221,2092,Bathanaha
+10,221,2094,Bokhra
+10,221,2095,Choraut
+10,221,2103,Runnisaidpur
+10,224,2139,Chehrakala
+10,224,2141,Garaul
+10,224,2147,Patedhi Belsar
+10,224,2151,Sahdei Buzurg
+10,611,6507,Kapri
+10,611,6508,Sonbhadra-Bansi-Surajpur
+11,225,2153,Nandok
+11,225,6532,Khamdong
+11,225,6534,Rakdong Tintek
+11,225,6535,Ranka
+11,225,6562,Martam
+11,226,6522,Passingdang
+11,226,6523,Kabi Tingda
+11,227,2158,Ravangla
+11,227,6524,Temi
+11,227,6525,Wok
+11,227,6527,Sumbuk
+11,227,6564,Namthang
+11,228,7138,Arithang Chongrang
+11,228,7139,Hee Martam
+11,741,6533,Duga
+11,741,6536,Rhenock
+11,741,6537,Reghu
+11,741,7137,Parkha
+11,741,7556,Namcheybong
+11,742,6530,Kaluk
+11,742,6531,Daramdin
+11,742,7140,Chumbong Chakung
+11,742,7141,Mangalbarey
+11,742,7501,Baiguney
+12,229,2161,Bordumsa
+12,229,2162,Changlang
+12,229,2166,Khagam-Miao
+12,229,2167,Nampong
+12,229,6814,Khimiyang
+12,229,6815,Manmao
+12,229,6816,Diyun
+12,229,6817,Vijoynagar
+12,229,7179,Yatdam
+12,229,7532,Kantang
+12,230,2169,Anini-Mepi
+12,230,7027,Anelih Arzu
+12,230,7028,Etalin Malinye
+12,231,2172,Bameng
+12,231,2174,Chayangtajo
+12,231,2180,Seppa
+12,231,7071,Bana
+12,231,7072,Pipu
+12,231,7073,Khenewa
+12,231,7345,Sawa
+12,231,7539,Lada
+12,232,2186,Mebo
+12,232,7053,Pasighat
+12,232,7054,Ruksin
+12,232,7544,Bilat
+12,233,2193,Damin
+12,233,2195,Koloriang
+12,233,2196,Nyapin
+12,233,7079,Sangram
+12,233,7080,Sarli
+12,233,7082,Parsiparlo
+12,233,7535,Phassang
+12,233,7541,Paniasang
+12,233,7542,Polosang
+12,234,2214,Tezu
+12,234,2216,Wakro
+12,235,2218,Hunli-Kronli
+12,235,2222,Roing
+12,235,7052,Dambuk
+12,236,2225,Hong-Hari
+12,236,2233,Ziro-I
+12,236,2236,Ziro-Ii
+12,236,7075,Pistana
+12,237,2238,Doimukh
+12,237,2243,Sagalee
+12,237,6810,Mengio
+12,237,6812,Balijan
+12,237,6813,Kimin
+12,238,2247,Jang-Thingbu
+12,238,2249,Lumla
+12,238,2251,Tawang
+12,238,6806,Kitpi
+12,238,6807,Zemithang Dudunghar
+12,238,6808,Mukto Bongkhar
+12,239,7076,Namsang
+12,239,7077,Khonsa
+12,239,7078,Lazu
+12,239,7145,Dadam
+12,239,7146,Borduria
+12,239,7543,Bari Basip
+12,240,2270,Mariyang
+12,240,2271,Tuting
+12,240,2272,Yingkiong
+12,240,7066,Geku
+12,240,7067,Singa Gelling
+12,240,7068,Jengging
+12,241,2275,Giba
+12,241,2276,Daporijo
+12,241,2278,Dumporijo
+12,241,2281,Nacho
+12,241,2285,Taliha
+12,241,6798,Limeking
+12,241,6799,Payeng
+12,241,6800,Chetam
+12,241,6801,Baririjo
+12,241,6803,Siyum
+12,241,7538,Taksing
+12,242,2287,Dirang
+12,242,2289,Kalaktang
+12,242,2294,Thrizino
+12,242,6804,Nafra
+12,242,6805,Singchung
+12,243,2299,Along West
+12,243,2307,Liromoba-Yomcha
+12,243,7058,Along East
+12,243,7061,Darak
+12,243,7534,Bagra
+12,628,2207,Hawai-Walong
+12,628,2208,Hayuliang
+12,628,7069,Chaglagam
+12,628,7070,Manchal
+12,666,6794,Pongchau
+12,666,6796,Niausa
+12,666,7029,Kanubari
+12,666,7030,Wakka
+12,666,7530,Lawnu
+12,677,2192,Chambang
+12,677,2197,Palin
+12,677,2202,Tali
+12,677,7081,Pipsorang
+12,677,7083,Yangte
+12,677,7084,Gangte
+12,678,7025,Lekang
+12,678,7149,Namsai
+12,678,7150,Chowkham
+12,679,2189,Pangin
+12,679,2305,Kaying
+12,679,2311,Rumgong
+12,679,7055,Riga
+12,679,7346,Rebo Parging
+12,679,7347,Boleng
+12,679,7533,Payum
+12,718,2232,Tamen-Raga
+12,718,6802,Puchi Geko
+12,718,7531,Gepen
+12,718,7536,Persin Dollungmukh
+12,718,7537,Kamporijo
+12,719,2303,Gensi
+12,719,7056,Ramle Bango
+12,719,7060,Likabali
+12,719,7540,Kangku
+12,723,2175,Pakkekessang
+12,723,7074,Seijosa
+12,724,2300,Basar
+12,724,7062,Daring
+12,724,7090,Tirbin
+12,725,2309,Mechuka-Tato
+12,725,7059,Manigoan
+13,244,7564,East Dimapur
+13,244,7565,West Dimapur
+13,245,2320,Kohima
+13,246,2328,Ongpangkong(North)
+13,246,2329,Ongpangkong(South)
+13,247,2331,Mon
+13,248,2339,Phek
+13,249,2346,Sangsangyu
+13,250,2352,Wokha
+13,250,2353,Wozhuro-Ralan
+13,251,2358,Zunheboto
+13,251,6510,Suruhoto
+13,613,2322,Tenning
+13,614,6511,Kiphire
+13,614,6758,Khonsa
+13,764,2314,Kuhuboto
+13,764,6749,Aghunaqa
+13,788,,Meluri
+13,788,2337,Meluri
+13,788,6753,Weziho
+14,253,7317,Khangbarol
+14,254,6571,Lamka
+14,254,7313,Suangdoh
+14,254,7314,Mualnuam
+14,254,7315,Lanva
+14,254,7316,Lamka South
+14,255,7161,Kshetrigao CD Block
+14,255,7162,Keirao CD Block
+14,255,7187,Heingang CD Block
+14,255,7188,Sawombung CD Block
+14,256,2368,Haorangsabal
+14,256,7153,Hiyangthang
+14,257,7328,Phaibung Khullen
+14,258,2377,Tamei
+14,258,2379,Tousem
+14,259,7159,Lilong CD Block
+14,259,7160,Wangjing CD Block
+14,260,6607,Lungchong Meiphai
+14,260,7306,Jessami Td
+14,711,7178,Langmeidong
+14,712,2370,Kangpokpi
+14,713,7164,Borobekra CD Block
+14,713,7307,Jiribam C D Block
+14,714,7311,Haochong
+14,717,7308,Sahamphung Td Block
+15,261,2390,Thingsulthliah
+15,263,2395,Thingdawl
+15,264,2396,Bungtlang South
+15,265,2400,Bunghmun
+15,265,7545,Tlabung
+15,266,7546,Kawrtethawveng
+16,269,2411,Chawmanu
+16,269,2412,Dumburnagar
+16,269,2413,Manu
+16,269,2414,Salema
+16,269,6729,Durgachowmuhani
+16,269,6780,Raishyabari
+16,269,6781,Ganganagar
+16,270,2415,Damcherra
+16,270,2416,Dasda
+16,270,2418,Jampui Hills
+16,270,2419,Kadamtala
+16,270,6727,Jubarajnagar
+16,270,6783,Kalacherra
+16,270,6784,Laljuri
+16,271,2424,Bokafa
+16,271,2425,Hrishyamukh
+16,271,2431,Rajnagar
+16,271,2432,Rupaichari
+16,271,2433,Satchand
+16,271,6723,Jolaibari
+16,271,6788,Poangbari
+16,271,6789,Bharat Chandra Nagar
+16,272,2436,Dukli
+16,272,2437,Hezamara
+16,272,2443,Mandwai
+16,272,6721,Lefunga
+16,272,6790,Old Agartala
+16,272,6791,Bamutia
+16,272,6792,Belbari
+16,652,2440,Kalyanpur
+16,652,2446,Mungiakami
+16,652,2447,Padmabil
+16,652,2449,Tulashikhar
+16,653,2435,Boxanagar
+16,653,2441,Kathalia
+16,653,2444,Nalchar
+16,653,6786,Charilam
+16,653,6787,Mohanbhog
+16,654,2426,Kakraban
+16,654,2428,Killa
+16,654,2429,Matabari
+16,654,2430,Ompi
+16,654,6725,Silachari
+16,654,6782,Tepania
+16,655,2417,Gournagar
+16,655,2422,Pecharthal
+16,655,6785,Chandipur
+17,274,2455,Khadarshnong-Laitkroh
+17,275,7523,Namdong
+17,276,7596,Mawhati
+17,277,7520,Siju
+17,278,2480,Salsella
+17,278,7527,Batabari
+17,279,7521,Rambrai
+17,279,7524,Ri-Muliang
+17,279,7526,Shallang
+17,656,7522,Adokgre
+17,657,2464,Wapung
+17,657,7525,Lumshnong
+17,663,7180,Rerapara
+17,663,7563,Purakhasia
+18,280,2490,Ghilajhari-Rupsi
+18,280,2492,Chakchaka
+18,280,2494,Gobardhana
+18,280,2495,Gomaphulbari
+18,280,2497,Mandia
+18,280,2498,Pakabetbari
+18,280,2500,Sarukhetri
+18,281,2503,Bidyapur
+18,281,2504,Manikpur
+18,281,2507,Tapattary
+18,282,2508,Banskandi
+18,282,2509,Barjalenga
+18,282,2510,Binnakandi
+18,282,2511,Borkhola
+18,282,2512,Kalain
+18,282,2513,Katigorah
+18,282,2515,Dholai Narsingpur
+18,282,2516,Palonghat
+18,282,2517,Rajabazar
+18,282,2521,Tapang
+18,282,2522,Udharbond
+18,282,7597,Rongpur
+18,283,2523,Bechimari
+18,283,2527,Dalgaon-Sialmari
+18,283,2528,Kalaigaon
+18,283,2535,Pachim-Mangaldai
+18,283,2537,Pub-Mangaldai
+18,283,6553,Khoirabari
+18,284,2544,Sissiborgaon
+18,284,2545,Bordoloni
+18,284,2547,Machkhowa
+18,284,2548,Murkongselek
+18,284,7598,Simen-Sissitangani
+18,285,2549,Agomani
+18,285,2550,Bilasipara
+18,285,2551,Birshing-Jarua
+18,285,2552,Chapar Salkocha
+18,285,2555,Dharamasala
+18,285,2556,Golakganj
+18,285,2557,Naskara Jamadarhat
+18,285,2560,Nayeralga
+18,285,2562,Athani
+18,285,2636,Hatidhura
+18,285,6559,Balajan
+18,286,2563,Barbaruah
+18,286,2564,Naharkatia
+18,286,2565,Khowang
+18,286,2566,Lahoal
+18,287,2571,Jaleswar
+18,287,2572,Kamakhyabari
+18,287,2573,Paikan
+18,287,2574,Dudhnoi
+18,287,2576,Sri Suryagiri
+18,287,2577,Rongjuli
+18,288,2578,Golaghat Central
+18,288,2579,Golaghat East
+18,288,2580,Dergaon South
+18,288,2581,Golaghat South
+18,288,2582,Golaghat West
+18,288,2583,Gomariguri
+18,288,2584,Dergaon North
+18,288,2585,Morongi
+18,289,2588,Katlicherra
+18,289,2590,South Hailakandi
+18,290,2591,East Teok
+18,290,2592,Jorhat Central
+18,290,2594,Kaliapani
+18,290,2596,North West Jorhat
+18,291,2599,Bezera
+18,291,2600,Bihdia -Jajikona
+18,291,2602,Bongaon
+18,291,2605,Chayani Rani
+18,291,2606,Chhaygaon Maa Chandika
+18,291,2612,Rampur
+18,291,2613,Rangia
+18,291,2614,Rani
+18,291,2615,Sualkuchi
+18,292,2617,Bokajan
+18,292,2619,Howraghat
+18,292,2620,Langsomepi
+18,292,2621,Lumbajong
+18,292,2622,Nilip
+18,292,2624,Rongmongwe
+18,292,2625,Samelangso
+18,293,2627,Badarpur Chaitanyanagar
+18,293,2628,Dullavcherra
+18,293,2629,Lowairpoa
+18,293,2630,Malegarh
+18,293,2632,Bhairab Nagar
+18,294,2550,Bilasipara
+18,294,2552,Chapar Salkocha
+18,294,2556,Golakganj
+18,294,2634,Dotma
+18,294,2635,Gossaigaon
+18,294,2636,Hatidhura
+18,294,2637,Kachugaon
+18,294,6566,Chapor-Salkocha-Btc
+18,294,6567,Bilashipara-Btc
+18,294,6568,Mahamaya-Btc
+18,294,6569,Golakganj-Btc
+18,294,6570,Rupshi-Btc
+18,294,6595,Debitola-Btc
+18,295,2641,Boginadi
+18,295,2642,Dhakuakhana
+18,295,2643,Ghilamara
+18,295,2644,Karunabari
+18,295,2645,Lakhimpur
+18,295,2647,Ranganodi
+18,295,2648,Nowboicha
+18,296,2650,Bhurbandha
+18,296,2651,Dolongghat (Part)
+18,296,2652,Kapili
+18,296,2654,Mayang
+18,297,2657,Barhampur
+18,297,2663,Juria
+18,297,2666,Kathiatoli
+18,297,2667,Khagarijan
+18,297,2668,Singimari
+18,297,2670,Niz Dhing
+18,297,2671,Pachim Kaliabor
+18,297,2672,Pakhimoria
+18,297,2674,Garajan
+18,297,7599,Bagariguri
+18,298,2677,Barigog Banbhag
+18,298,2680,Borbhag
+18,298,2682,Madhupur
+18,298,2684,Paschim Nalbari
+18,298,2687,Tihu
+18,298,7601,Ghograpar
+18,299,2688,Diyang Valley
+18,299,2689,Diyungbra
+18,299,2690,Harangajao
+18,299,2691,Jatinga Valley
+18,299,2692,New Sangbar
+18,300,2694,Demow
+18,300,2695,Gaurisagar
+18,300,2699,Sivasagar
+18,301,2703,Balipara
+18,301,2705,Bihaguri
+18,301,2707,Borchala
+18,301,2709,Dhekiajuli
+18,301,2710,Gabhoru
+18,301,2711,Naduar
+18,301,2713,Rangapara
+18,301,2715,Sootea
+18,302,2716,Makum
+18,302,2717,Digboi
+18,302,2718,Itakhuli
+18,302,2722,Saikhowa
+18,612,2502,Borobazar
+18,612,2504,Manikpur
+18,612,2505,Sidli-Chirang
+18,612,7151,Manikpur Part
+18,616,2494,Gobardhana
+18,616,2496,Jalah
+18,616,2676,Barama
+18,616,2681,Dhamdhama
+18,617,6548,Odalguri
+18,617,6549,Bhergaon
+18,617,6551,Rowta
+18,617,6554,Borsola
+18,617,6555,Bechimari
+18,617,6556,Dalgaon-Sialmari
+18,617,6557,Pub-Mangaldai
+18,617,6558,Paschim-Mangaldai
+18,618,2607,Dimoria
+18,618,6560,Ramcharani
+18,705,2702,Baghmara
+18,705,2704,Behali
+18,705,2708,Chaiduar
+18,705,2712,Pub Chaiduar
+18,705,2714,Sakomatha
+18,706,2598,Ujani Majuli
+18,707,2554,Fekamari
+18,708,2696,Lakuwa
+18,708,2700,Mahmara
+18,709,2659,Binakandi
+18,709,2660,Dhalpukhuri
+18,709,2662,Jugijan
+18,709,2669,Lumding
+18,709,2675,Udali
+18,710,2616,Amri
+18,710,2618,Chinthong
+18,710,2623,Rongkhang
+18,710,2626,Socheng
+18,739,2489,Bajali
+18,739,2491,Bhabanipur
+18,756,2608,Goreswar
+18,756,2683,Nagrijuli
+19,304,2763,Kultali
+19,304,2770,Pathar Pratima
+19,305,2783,Khatra-I
+19,305,2788,Raipur-I
+19,308,2853,Mekliganj
+19,310,2874,Hili
+19,310,2876,Kushmandi
+19,312,2887,Arambagh
+19,312,2891,Chinsurah-Magrah
+19,312,2901,Pursurah
+19,312,2903,Sirampur-Uttarpara
+19,313,2909,Bally-Jagacha
+19,314,7483,Banarhat
+19,314,7484,Kranti
+19,316,2932,Bamongola
+19,316,2938,Harishchandrapur-I
+19,316,2939,Harishchandrapur-Ii
+19,316,2944,Old Malda
+19,317,2952,Deshapran
+19,317,2959,Mahishadal
+19,317,2964,Panskura-I
+19,317,2965,Patashpur-I
+19,317,2966,Patashpur-Ii
+19,317,2969,Shahid Matangini
+19,319,3004,Bhagabangola-Ii
+19,319,3016,Murshidabad-Jiagunj
+19,319,3024,Shamsherganj
+19,703,2987,Jambani
+20,323,3073,Giddhor
+20,323,3074,Shaligram Ram Narayanpur Alias Hunterganj
+20,323,3077,Lawalong
+20,323,3078,Pathalgada
+20,324,3084,Karown
+20,324,6623,Sonaraithari
+20,325,3090,Baghmara
+20,325,3092,Dhanbad
+20,325,3093,Govindpur
+20,325,3095,Nirsa
+20,325,6642,Purvi Tundi
+20,325,7111,Kaliasol
+20,326,3099,Gopikander
+20,326,3103,Masaliya
+20,326,3107,Sikaripara
+20,327,3108,Bahragora
+20,327,6633,Gurabanda
+20,328,3125,Manjhiaon
+20,328,3126,Meral
+20,328,7366,Bargad
+20,329,3137,Gandey
+20,329,3141,Pirtand
+20,330,3146,Meharma
+20,330,3148,Poraiyahat
+20,330,6641,Basantray
+20,331,6625,Albert Ekka
+20,332,3165,Bishnugarh
+20,332,3166,Chouparan
+20,332,3176,Sadar
+20,332,6708,Katkamdag
+20,332,6711,Chalkusha
+20,335,7365,Saryu
+20,337,3200,Littipara
+20,337,3202,Pakur
+20,338,3207,Medininagar
+20,338,3211,Lesliganj
+20,338,6644,Mohamadganj
+20,338,6646,Nawdiha Bazar
+20,339,3235,Tamar
+20,341,3247,Gamharia
+20,341,3252,Rajnagar
+20,341,3253,Seraikella
+20,342,3260,Thethaitanger
+20,342,6613,Bansjore
+20,343,3264,Goelkera
+20,343,3270,Manjhgaon
+20,606,3218,Arki
+21,344,3283,Talacher
+21,345,3284,Agalpur
+21,345,3288,Deogaon
+21,345,3289,Gudvella
+21,345,3292,Muribahal
+21,345,3294,Puintala
+21,346,3298,Bahanaga
+21,346,3299,Baleshwar
+21,346,3305,Nilgiri
+21,346,3308,Simulia
+21,347,3313,Barpali
+21,347,3318,Jharbandh
+21,347,3319,Padampur
+21,347,3320,Paikmal
+21,347,3321,Sohella
+21,348,3322,Basudevpur
+21,348,3323,Bhadrak
+21,348,3325,Bonth
+21,349,3329,Boudh
+21,349,3330,Harabhanga
+21,350,3335,Banki- Dampara
+21,350,3336,Baranga
+21,350,3338,Kantapada
+21,350,3344,Tangi Choudwar
+21,351,3346,Barkote
+21,351,3348,Tileibani
+21,352,3351,Gondia
+21,352,3353,Kamakhyanagar
+21,352,3355,Odapada
+21,352,3356,Parjang
+21,353,3357,Gosani
+21,353,3358,Gumma
+21,353,3361,Nuagada
+21,354,3364,Aska
+21,354,3365,Beguniapada
+21,354,3366,Bellaguntha
+21,354,3369,Chatrapur
+21,354,3370,Chikiti
+21,354,3374,Hinjilicut
+21,354,3377,Khallikote
+21,354,3378,Kukudakhandi
+21,354,3379,Patrapur
+21,354,3380,Polosara
+21,354,3381,Purushottampur
+21,354,3382,Rangeilunda
+21,354,3383,Sanakhemundi
+21,354,3384,Sheragada
+21,355,3388,Erasama
+21,355,3389,Jagatsinghpur
+21,355,3392,Raghunathpur
+21,356,3394,Badchana
+21,356,3395,Bari
+21,356,3397,Dahrmasala
+21,356,3398,Danagadi
+21,356,3399,Dasarathapur
+21,356,3400,Jajpur
+21,356,3401,Korei
+21,356,3402,Rasulpur
+21,357,3405,Kirmira
+21,358,3409,Bhawanipatna
+21,358,3410,Dharamagarh
+21,358,3414,Kalampur
+21,358,3415,Karlamunda
+21,359,3423,Chakapad
+21,359,3424,Daringibadi
+21,359,3426,K.Nuagan
+21,359,3430,Phulbani
+21,359,3433,Tumudibandh
+21,360,3434,Aul
+21,360,3436,Garadapur
+21,360,3437,Kendrapada
+21,361,3444,Bansapal
+21,361,3448,Harichadanpur
+21,361,3449,Hatadihi
+21,361,3454,Saharapada
+21,362,3460,Bhubaneswar
+21,362,3461,Bolagarh
+21,362,3462,Chilika
+21,362,3463,Jatni
+21,363,3468,Borigumma
+21,363,3474,Lamtaput
+21,363,3475,Laxmipur
+21,363,3479,Semiliguda
+21,364,3481,Khairaput
+21,364,3482,Korukonda
+21,365,3487,Badasahi
+21,365,3489,Bangriposi
+21,365,3490,Baripada
+21,365,3491,Betnoti
+21,365,3492,Bijatala
+21,365,3494,Gopabandhunagar
+21,365,3496,Joshipur
+21,365,3500,Kuliana
+21,365,3501,Kusumi
+21,365,3502,Morada
+21,365,3505,Rasgovindpur
+21,365,3506,Samakhunta
+21,365,3507,Saraskana
+21,365,3508,Sukruli
+21,366,3514,Dabugam
+21,366,3515,Jharigam
+21,366,3517,Nabarangpur
+21,366,3518,Nandahandi
+21,366,3519,Papadahandi
+21,366,3522,Umerkote
+21,367,3523,Bhapur
+21,367,3526,Khandapara
+21,369,3541,Kanas
+21,370,3547,Bissamcuttack
+21,370,3551,Kalyansingpur
+21,370,3552,Kasipur
+21,370,3553,Kolnara
+21,370,3556,Ramanaguda
+21,371,3558,Bamra
+21,371,3559,Dhankauda
+21,371,3562,Kuchinda
+21,371,3563,Maneswar
+21,372,3568,Birmaharajpur
+21,372,3570,Sonepur
+21,372,3572,Ullunda
+21,373,3573,Balisankara
+21,373,3574,Bargaon
+21,373,3576,Bonaigarh
+21,373,3580,Kuarmunda
+21,373,3585,Nuagaon
+21,373,3586,Rajgangpur
+21,373,3587,Subdega
+21,373,3589,Tangarpali
+22,374,3591,Bakawand
+22,375,3604,Belha
+22,376,3619,Geedam
+22,376,3622,Kuwakonda
+22,377,3628,Nagari
+22,379,3642,Bamhindih
+22,380,3656,Patthalgaon
+22,380,3657,Pharsabahar
+22,381,3661,Durgukondal
+22,381,3663,Koilebeda
+22,382,3668,S.Lohara
+22,383,3673,Podi Uparoda
+22,384,3676,Khadgawana
+22,385,3679,Bagbahara
+22,386,3685,Dharamjaigarh
+22,386,3689,Pussore
+22,387,3700,Dharsiwa
+22,388,3712,Dongarghar
+22,389,3719,Batauli
+22,389,3734,Udaipur
+22,636,3615,Bhopal Patnam
+22,636,3624,Usoor
+22,637,3601,Orchha(Abhujmad)
+22,643,3596,Keshkal
+22,643,3602,Pharasgaon
+22,645,3698,Chhurra
+22,645,3701,Fingeshwar
+22,645,3702,Gariyaband
+22,646,3634,Dondilohara
+22,648,3725,Odagi
+22,649,3721,Kusmi
+22,649,3730,Ramchandrapur
+22,734,3605,Gaurella-1
+22,734,3606,Gaurella-2
+22,760,3676,Khadgawana
+22,761,3708,A.Chowki (Td)
+22,761,3714,Manpur (Td)
+22,761,3715,Mohala (Td)
+22,762,3644,Dabhara
+23,390,3739,Pushprajgarh
+23,393,3755,Newali
+23,393,3759,Sendhawa
+23,394,3767,Ghoradongri
+23,395,3776,Raon
+23,396,3778,Phanda
+23,398,3781,Bada Malehara
+23,398,3782,Barigarh
+23,398,3786,Lavkush Nagar
+23,400,3805,Pathariya
+23,403,3817,Bagh
+23,403,3824,Nalchha
+23,403,3825,Nisarpur
+23,403,3827,Tirla
+23,403,3828,Umarban
+23,404,3829,Amarpur
+23,404,3832,Karanjiya
+23,404,3833,Mehandwani
+23,404,3834,Samnapur
+23,405,3836,Baladi
+23,405,3837,Chhaigaon Makhan
+23,406,3845,Chanchoda
+23,407,3849,Dabra
+23,407,3851,Morar
+23,409,3855,Makhan Nagar
+23,409,3857,Narmadapuram
+23,409,3858,Kesla
+23,410,3865,Sanwer
+23,411,3868,Majhouli
+23,413,3887,Dheemerkheda
+23,413,3888,Katni
+23,414,3891,Barwah
+23,414,3892,Bhagvanpura
+23,414,3894,Gogawan
+23,414,3899,Ziranya
+23,415,3901,Bijadandi
+23,415,3902,Ghughri
+23,415,3904,Mawai
+23,415,3905,Mohgaon
+23,417,3918,Pahadgarh
+23,418,3921,Babai Chichali
+23,418,3922,Chawarpatha
+23,418,3926,Sainkheda
+23,420,3931,Gunour
+23,421,3938,Obaidallaganj
+23,421,3939,Sanchi
+23,422,3947,Zirapur
+23,424,3954,Gangev
+23,424,3960,Rewa
+23,425,3969,Malthone
+23,426,3980,Sohawal
+23,428,3989,Dhanaura
+23,428,3990,Kahnapas(Ghansaur)
+23,429,3996,Burhar
+23,430,4003,Moman Badodia
+23,432,4013,Khaniadhana
+23,433,4024,Sidhi
+23,638,4020,Devsar
+23,638,4026,Baidhan
+23,639,3874,Bhabra
+23,639,3877,Katthiwada
+23,639,3882,Sondwa
+23,639,3884,Udaigarh
+23,667,4001,Barod
+24,438,4049,Ahmadabad City
+24,439,4070,Saverkundla
+24,440,4071,Anand
+24,441,4082,Dantivada
+24,441,7605,Ogad
+24,441,7615,Hadad
+24,445,4111,Dahod
+24,445,4112,Devgad Bariya
+24,445,7613,Sukhsar
+24,445,7616,Govind Guru Limdi
+24,446,4120,Kalol
+24,447,4125,Jamnagar
+24,448,4136,Malia
+24,450,7618,Fagvel
+24,451,4166,Bechraji
+24,451,4170,Satlasna
+24,452,4175,Dediyapada
+24,452,7611,Chikda
+24,453,4179,Chikhali
+24,453,4183,Vansda
+24,454,4192,Morvahadaf
+24,455,7120,Sankheshwar
+24,457,7133,Vinchhiya
+24,459,4236,Mandvi
+24,459,4242,Suratcity
+24,459,7610,Areth
+24,459,7620,Ambika
+24,461,4266,Shinor
+24,461,4267,Vadodara(City And Rural)
+24,461,4268,Waghodia
+24,462,7614,Nana Pondha
+24,641,7622,Ukai
+24,668,4257,Chhota Udepur
+24,668,4261,Kawant
+24,668,4262,Naswadi
+24,668,7617,Kadval
+24,669,7604,Godhar
+24,669,7612,Kothmba
+24,672,7619,Shamlaji
+24,672,7621,Sathamba
+24,675,7158,Girgadhda
+24,676,4050,Barvala
+24,789,,Vav-Tharad
+24,789,4080,Bhabhar
+24,789,4084,Deodar
+24,789,4088,Tharad
+24,789,4090,Vav
+24,789,7119,Lakhani
+24,789,7135,Suigam
+24,789,7602,Rah
+24,789,7603,Dharnidhar
+27,466,4277,Akole
+27,466,4281,Ahilyanagar
+27,466,4285,Rahata
+27,468,4300,Anjangaon S
+27,468,4302,Chandur Ril
+27,468,4303,Chandur Bz
+27,468,4306,Dhamangaon Ril
+27,468,4309,Nandgaon Kh
+27,468,4310,Tiwsa
+27,469,4312,Chhatrapati Sambhajinagar
+27,469,4314,Kanand
+27,469,4315,Khultabad
+27,470,4321,Ambajogai
+27,470,4323,Beed
+27,470,4327,Majalgaon
+27,470,4328,Parali V .
+27,470,4330,Shirur ( Ka )
+27,472,4341,D. Raja
+27,473,4353,Bhadrawati
+27,473,4361,Nagbhid
+27,473,4364,Saoli
+27,474,4369,Shindkhede
+27,475,4373,Bhamaragad
+27,475,4375,Desaiganj (Wadsa)
+27,476,4386,Gondia
+27,477,4392,Basmat
+27,478,4399,Bodwad
+27,478,4406,Muktainagar
+27,479,4415,Jafrabad
+27,480,4419,Ajara
+27,480,4420,Gagan Bavada
+27,480,4424,Hatkanangale
+27,480,4426,Karveer
+27,481,4431,Ahemadpur
+27,484,4444,Bhivapur
+27,484,4446,Kalmeshwar
+27,484,4450,Mouda
+27,484,4451,Nagpur
+27,484,4455,Saoner
+27,485,4467,Mahur
+27,485,4468,Modkhed
+27,485,4469,Mokhed
+27,485,4470,Naigaon (Kh)
+27,486,4474,Akarani
+27,486,4476,Navapur
+27,486,4477,Shahada
+27,486,4478,Taloda
+27,487,4480,Chandwad
+27,487,4492,Trimbak
+27,487,4493,Yeola
+27,488,4494,Bhoom
+27,488,4497,Omerga
+27,488,4498,Dharashiv
+27,489,4504,Manwat
+27,490,4519,Maval
+27,490,4522,Purandar
+27,491,4530,Mhasala
+27,492,4540,Chipalun
+27,492,4548,Sangmeshwar
+27,493,4550,Jath
+27,493,4553,Khanapur-Vita
+27,493,4558,Valva-Islampur
+27,494,4559,Jawali
+27,495,4570,Deogad
+27,495,4572,Kankavali
+27,495,4574,Malvan
+27,495,4576,Vaibhavawadi
+27,496,4586,Sangola
+27,496,4588,South Solapur
+27,497,4589,Ambernath
+27,500,4619,Babhulgaon
+27,500,4633,Zari Jamni
+27,665,4603,Wada
+28,502,4710,Kalyandrug
+28,502,4741,Tadipatri
+28,503,4786,Pulicherla H/O Reddivaripalle
+28,503,4795,Santhipuram Ho Arimuthanapalle
+28,503,4812,Yadamari
+28,504,4818,Brahmamgarimatham.
+28,504,4820,Chapadu
+28,504,4823,Chintakomma Dinne
+28,504,4837,Mydukur
+28,504,4839,Nandalur
+28,504,4848,Rajampet
+28,504,4855,Sri Avadutha Kasinayana
+28,504,4856,T.Sundupalle
+28,504,4859,Veeraballi
+28,504,4860,Veerapanayani Palle
+28,505,4884,Kapileswarapuram
+28,505,4894,Mandapeta
+28,505,4910,Rayavaram
+28,505,5748,Thallapudi
+28,506,4930,Chebrole
+28,510,5104,Challapalli
+28,510,5121,Kruttivennu
+28,511,5193,Peddakadabur
+28,515,5378,Butchireddipalem
+28,515,5380,Chillakur
+28,515,5386,Gudur
+28,515,5394,Kota
+28,515,5400,Nellore Rural
+28,517,5454,Addanki
+28,517,5456,Ballikurava
+28,517,5467,Gudluru
+28,517,5470,Janakavaram Ponguluru
+28,517,5471,Kandukur
+28,517,5477,Korisapadu
+28,517,5480,Lingasamudram
+28,517,5496,Santhamaguluru
+28,517,5503,Ulavapadu
+28,517,5506,Voletivari Palem
+28,519,5550,Ichapuram
+28,519,5554,Kotabommili
+28,519,5555,Kotturu
+28,519,5556,L.N Peta
+28,519,5578,Vajrapukotturu
+28,521,5571,Santhakavati
+28,521,5625,Bhoghapuram
+28,523,5718,Elamanchili
+28,523,5732,Narsapur
+28,523,5736,Palakoderu
+28,523,5740,Vasavi Penugonda
+28,744,5581,Achutapuram
+28,746,4890,U.Kothapalle
+28,746,6501,Routhulapudi
+28,747,4898,Pamarru
+28,748,5075,Kukkunur
+28,748,5092,Velairpad
+28,748,5100,Agiripalli
+28,750,4931,Cherukupalle
+28,750,5507,Yddana Pudi
+28,751,4925,Atchempet
+28,751,4932,Chilakaluripet
+28,751,4953,Narasaraopeta
+28,751,4970,Savalyapuram
+28,751,4977,Veldurthy
+28,752,4752,Buchinadidu Khandriga
+28,752,4785,Pitchatur
+28,752,4824,Chitvel
+28,752,4832,Kodur
+28,752,4840,Obulavaripalle
+28,752,4842,Penagalur
+28,752,4847,Pullampeta
+28,752,5399,Naidupeta
+28,752,5401,Ozili
+28,753,4756,Chowdepalle
+28,753,4784,Piler
+28,753,4787,Punganur
+28,753,4797,Sodam
+28,753,4798,Somala
+28,753,4851,Rayachoty
+28,754,4722,Nambulapulikunta
+28,754,4724,Obuladevarecheruvu
+28,755,5161,Dhone Alias Dronachalam
+28,755,5172,Koilakuntla
+28,755,5192,Peapully
+28,755,5196,Sirivel
+28,755,5201,Velugodu
+28,790,,Markapuram
+28,790,5455,Ardhaveedu
+28,790,5457,Bestavaripeta
+28,790,5458,Chandra Sekhara Puram
+28,790,5462,Cumbum
+28,790,5465,Dornala
+28,790,5466,Giddaluru
+28,790,5468,Hanumanthuni Padu
+28,790,5472,Kanigiri
+28,790,5474,Komarolu
+28,790,5475,Konakanamittla
+28,790,5482,Markapur
+28,790,5488,Pamur
+28,790,5490,Peda Araveedu
+28,790,5491,Pedacherlo Palle
+28,790,5492,Podili
+28,790,5494,Pullalacheruvu
+28,790,5495,Racherla
+28,790,5500,Tarlupadu
+28,790,5502,Tripuranthakam
+28,790,5504,Veligandla
+28,790,5508,Yerragondapalem
+28,791,,Polavaram
+28,791,4865,Addateegala
+28,791,4874,Devipatnam
+28,791,4876,Gangavaram
+28,791,4895,Maredumilli
+28,791,4905,Rajavommangi
+28,791,4907,Rampachodavaram
+28,791,4920,Y. Ramavaram
+28,791,5062,Chintoor
+28,791,5076,Kunavaram
+28,791,5091,Vararamachandrapuram
+28,791,6829,Nellipaka
+29,524,5755,Bilagi
+29,524,7368,Guledagudda
+29,526,5764,Devanhalli
+29,526,5765,Dodballapur
+29,526,5766,Hoskote
+29,527,5773,Bylahongal
+29,527,5778,Savadathi
+29,527,7372,Kagawada
+29,527,7373,Mudalagi
+29,527,7528,Yaragatti
+29,529,5792,Humnabad
+29,529,7430,Chittaguppa
+29,529,7431,Hulasuru
+29,529,7432,Kamalanagara
+29,530,5793,Basavana Bagewadi
+29,530,5797,Sindagi
+29,530,7398,Thalikoti
+29,530,7399,Thikota
+29,530,7485,Almel
+29,531,5800,Kollegala
+29,531,7378,Hanuru
+29,532,7497,Kalasa
+29,534,7428,Mudubidare
+29,534,7498,Mulki
+29,534,7499,Ullala
+29,535,5823,Harihara
+29,537,5832,Mundaragi
+29,537,5833,Naragund
+29,537,5835,Shirahatti
+29,538,5839,Chitapur
+29,538,7408,Shabad
+29,539,5853,Sakaleshpur
+29,540,5855,Hanagal
+29,540,5858,Ranebennur
+29,541,7488,Kushalanagar
+29,541,7489,Ponnampet
+29,542,7363,K G F
+29,543,5875,Gangavathi
+29,543,5878,Yelburga
+29,544,5881,Malvalli
+29,545,7500,Saligrama
+29,546,5897,Sindhanur
+29,546,7415,Sirawara
+29,630,5866,Chikballapur
+29,630,7557,Cheluru
+29,630,7558,Manchenahalli
+29,631,7529,Harohalli
+29,635,5843,Shahapur
+29,738,5822,Harappanahalli
+29,738,7376,Kottur
+31,553,5940,Agatti
+31,553,5941,Amini
+31,553,5942,Andrott
+31,553,5943,Chetlat
+31,553,5945,Kalpeni
+31,553,5946,Kavaratti
+31,553,5947,Kiltan
+31,553,5948,Minicoy
+31,553,7356,Bitra
+32,554,5950,Aryad
+32,554,5951,Bharanicavu
+32,554,5952,Champakulam
+32,554,5954,Harippad
+32,554,5955,Kanjikkuzhy
+32,554,5957,Muthukulam
+32,554,5958,Pattanakkad
+32,554,5959,Thycattussery
+32,554,5960,Veliyanad
+32,555,5961,Alangad
+32,555,5962,Angamali
+32,555,5963,Edappally
+32,555,5964,Koovappady
+32,555,5966,Mulanthuruthy
+32,555,5968,Palluruthy
+32,555,5969,Pampakuda
+32,555,5970,Parakkadav
+32,555,5972,Vadavucode
+32,555,5973,Vazhakkulam
+32,555,5974,Vypeen
+32,556,5976,Adimaly
+32,556,5977,Azhutha
+32,556,5979,Elemdesam
+32,556,5981,Kattappana
+32,556,5982,Nedumkandom
+32,557,5984,Edakkad
+32,557,5985,Irikkur
+32,557,5988,Kuthuparamba
+32,557,5990,Peravoor
+32,557,6694,Panoor
+32,557,6695,Kalliasseri
+32,558,5993,Kanhangad
+32,558,5994,Kasargod
+32,558,5995,Manjeshwar
+32,558,5996,Nileshwar
+32,558,6696,Parappa
+32,558,6697,Karadka
+32,559,5997,Anchal
+32,559,5999,Chadayamangalam
+32,559,6000,Chavara
+32,559,6001,Chittumala
+32,559,6002,Ithikkara
+32,559,6005,Mukhathala
+32,559,6006,Oachira
+32,559,6008,Sasthamcottah
+32,559,6009,Vettikkavala
+32,560,6010,Erattupetta
+32,560,6011,Ettumanoor
+32,560,6012,Kaduthuruthy
+32,560,6014,Lalam
+32,560,6015,Madappally
+32,560,6016,Pallom
+32,560,6017,Pampady
+32,560,6018,Uzhavoor
+32,560,6020,Vazhoor
+32,561,6021,Balusseri
+32,561,6022,Chelannur
+32,561,6023,Koduvally
+32,561,6025,Kunnamangalam
+32,561,6026,Kunnummal
+32,561,6027,Melday
+32,561,6028,Panthalayani
+32,561,6029,Perambra
+32,561,6030,Thodannur
+32,561,6031,Thuneri
+32,561,6032,Vadakara
+32,562,6033,Areakode
+32,562,6035,Kuttippuram
+32,562,6036,Malappuram
+32,562,6037,Mankada
+32,562,6040,Perumpadappu
+32,562,6042,Tanur
+32,562,6045,Vengara
+32,562,6046,Wandoor
+32,562,6692,Kalikavu
+32,563,6048,Attappadi
+32,563,6050,Kollengode
+32,563,6051,Kuzhalmannam
+32,563,6052,Malampuzha
+32,563,6054,Nemmara
+32,563,6058,Sreekrishnapuram
+32,563,6059,Trithala
+32,564,6060,Elanthoor
+32,564,6061,Koipuram
+32,564,6065,Pandlam
+32,564,6066,Parakode
+32,564,6067,Pulikeezhu
+32,565,6069,Athiyannoor
+32,565,6071,Pothencode
+32,565,6072,Kilimanoor
+32,565,6074,Nemom
+32,565,6075,Parassala
+32,565,6076,Perumkadavila
+32,565,6078,Vamanapuram
+32,565,6080,Vellanad
+32,566,6081,Anthikkad
+32,566,6084,Cherpu
+32,566,6085,Chowannur
+32,566,6086,Irinjalakkuda
+32,566,6087,Kodakara
+32,566,6089,Mala
+32,566,6090,Mathilakam
+32,566,6091,Mullassery
+32,566,6092,Ollukkara
+32,566,6093,Pazhayannur
+32,566,6094,Puzhakkal
+32,566,6095,Thalikkulam
+32,566,6096,Vellangallur
+32,566,6097,Wadakkanchery
+32,567,6098,Kalpetta
+32,567,6693,Panamaram
+33,569,6101,Anamalai
+33,569,6105,Karamadai
+33,569,6108,Madukkarai
+33,569,6110,Periyanayakkanpalayam
+33,569,6111,Pollachi North
+33,569,6112,Pollachi South
+33,569,6114,Sarcarsamakulam
+33,569,6115,Sultanpet
+33,569,6117,Thondamuthur
+33,570,6120,Annagramam
+33,570,6122,Kammapuram
+33,570,6124,Keerapalayam
+33,570,6125,Komaratchi
+33,570,6127,Mangalur
+33,570,6128,Melbhuvanagiri
+33,570,6129,Nallur
+33,570,6131,Parangipettai
+33,570,6132,Vriddhachalam
+33,571,6136,Morappur
+33,571,6139,Pappireddipatty
+33,571,7477,Eriyur
+33,571,7478,Kadathur
+33,572,6142,Dindigul
+33,572,6143,Guziliamparai
+33,572,6145,Nattam
+33,572,6146,Nilakottai
+33,572,6149,Reddiyarchatiram
+33,572,6150,Shanarpatti
+33,572,6151,Thoppampatti
+33,572,6152,Vadamadurai
+33,572,6153,Vattalkundu
+33,573,6155,Ammapet
+33,573,6156,Andiyur
+33,573,6158,Bhavanisagar
+33,573,6159,Chennimalai
+33,573,6162,Gopichettipalaiyam
+33,573,6166,Modakurichi
+33,573,6170,Satyamangalam
+33,573,6171,Talavadi
+33,573,6172,Thoockanaickenpalaiyam
+33,574,6177,Kanchipuram
+33,574,6179,Kunnattur
+33,574,6186,Uttiramerur
+33,574,7729,Salavakkam
+33,575,6188,Agastiswaram
+33,575,6190,Kurunthancode
+33,575,6191,Melpuram
+33,575,6192,Munchira
+33,575,6193,Rajakkamangalam
+33,575,6194,Thackalai
+33,576,6198,K.Paramathy
+33,576,6202,Kulittalai
+33,576,6203,Thanthoni
+33,576,6204,Thogaimalai
+33,577,6207,Kaveripattinam
+33,577,6208,Kelamangalam
+33,577,6210,Mathur
+33,577,6212,Thally
+33,577,6214,Veppanapalli
+33,578,6215,Alanganallur
+33,578,6216,Chellampatti
+33,578,6217,Kallikudi
+33,578,6218,Kottampatti
+33,578,6222,Sedapatti
+33,578,6223,T.Kallupatti
+33,578,6224,Tirumangalam
+33,578,6225,Tirupparangunram
+33,579,6228,Keelaiyur
+33,579,6233,Nagappattinam
+33,579,6236,Thalanayar
+33,579,6237,Thirumarugal
+33,580,6239,Elacipalayam
+33,580,6240,Erumapatty
+33,580,6241,Kabilamalai
+33,580,6243,Mallasamudram
+33,580,6245,Namagiripet
+33,580,6247,Pallipalayam
+33,580,6248,Paramathy
+33,580,6249,Puduchatram
+33,580,6252,Tiruchengodu
+33,580,6253,Vennandur
+33,581,6263,Veppur
+33,582,6264,Annavasal
+33,582,6265,Arantangi
+33,582,6266,Arimalam
+33,582,6267,Avadaiyarkovil
+33,582,6268,Gandaravakottai
+33,582,6270,Kunnandarkoil
+33,582,6271,Manalmelkudi
+33,582,6272,Ponnamaravati
+33,582,6274,Thiruvarankulam
+33,582,6275,Tirumayam
+33,583,6277,Bogalur
+33,583,6279,Kamudi
+33,583,6280,Mandapam
+33,583,6282,Nainarkoil
+33,583,6283,Paramakkudi
+33,583,6286,Tiruppullani
+33,584,6289,Ayodhiyapattinam
+33,584,6291,Idappadi
+33,584,6292,Kadaiyampatty
+33,584,6293,Kolathur
+33,584,6294,Konganapuram
+33,584,6295,Macdonalds Choultry
+33,584,6296,Mecheri
+33,584,6297,Nangavalli
+33,584,6299,Panamarathupatti
+33,584,6300,Peddanaickenpalayam
+33,584,6303,Talavasal
+33,584,6304,Taramangalam
+33,584,6305,Valapady
+33,584,6306,Veerapandi
+33,585,6309,Ilayankudi
+33,585,6311,Kallal
+33,585,6312,Kannankudi
+33,585,6314,S. Pudur
+33,585,6315,Sakkottai
+33,585,6318,Tiruppathur
+33,585,6319,Tiruppuvanam
+33,586,6320,Ammapettai
+33,586,6323,Madukkur
+33,586,6324,Orattanadu
+33,586,6328,Sethubhavachatram
+33,586,6330,Thiruppanandal
+33,586,6332,Thiruvonam
+33,586,6333,Tiruvidaimarudur
+33,587,7628,Kundha
+33,587,7630,Pandalur
+33,588,6339,Bodinayakkanur
+33,588,6340,Chinnamanur
+33,588,6341,Kadamalaikundru Myladumparai
+33,588,6342,Kambam
+33,588,6345,Uttamapalaiyam
+33,589,6346,Ellapuram
+33,589,6347,Gummidipundi
+33,589,6348,Kadambathur
+33,589,6349,Minjur
+33,589,6352,Poondi
+33,589,6353,Puzhal
+33,589,6355,Sholavaram
+33,589,6357,Tiruvallur
+33,589,6358,Tiruvelangadu
+33,589,6359,Villivakkam
+33,589,7728,Madharpakkam
+33,590,6360,Kodavasal
+33,590,6361,Koradacherry
+33,590,6362,Kottur
+33,590,6364,Muthupettai
+33,590,6366,Nidamangalam
+33,590,6368,Tirutturaippundi
+33,591,6370,Andanallur
+33,591,6372,Manachanellur
+33,591,6374,Manikandam
+33,591,6377,Pullambadi
+33,591,6378,Tattayyangarpettai
+33,591,6379,Thiruverambur
+33,591,6380,Thottiam
+33,591,6381,Turaiyur
+33,591,6382,Uppiliapuram
+33,591,6383,Vaiyampatti
+33,592,6389,Kalakadu
+33,592,6396,Pappakudi
+33,592,6401,Valliyoor
+33,593,6403,Anakkavur
+33,593,6406,Chetput
+33,593,6408,Jawathu Hills
+33,593,6410,Keelpennathur
+33,593,6411,Pernamallur
+33,593,6413,Pudupalayam
+33,593,6415,Thellar
+33,593,6416,Thurinjapuram
+33,593,6420,West Arani
+33,593,7629,Mazhaiyur
+33,594,6421,Alwarthirunagari
+33,594,6422,Karungulam
+33,594,6426,Pudur
+33,594,6427,Sattankulam
+33,594,6428,Srivaikundam
+33,594,6431,Udangudi
+33,595,6437,Gudiyattam
+33,595,6441,Kaniyambadi
+33,595,6447,Peranambattu
+33,596,6457,Kanai
+33,596,6458,Kandamangalam
+33,596,6459,Koliyanur
+33,596,6460,Mailam
+33,596,6461,Marakkanam
+33,596,6462,Melmalayanur
+33,596,6463,Mugaiyur
+33,596,6464,Olakkur
+33,596,6472,Vallam
+33,596,7726,Kanjanur
+33,596,7727,Kiliyanur
+33,597,6475,Aruppukottai
+33,597,6477,Narikudi
+33,597,6478,Rajapalaiyam
+33,597,6481,Srivilliputtur
+33,610,6257,Jayamkondam
+33,610,6260,T. Palur
+33,610,6261,Thirumanur
+33,634,6104,Gudimangalam
+33,634,6113,Pongalur
+33,634,6118,Tiruppur
+33,634,6119,Udumalpet
+33,634,6163,Kangayam
+33,634,6165,Kundadam
+33,634,6167,Mulanur
+33,634,6173,Uttukkuli
+33,634,6174,Vellakoil
+33,729,6456,Kalrayanhills
+33,729,6465,Rishivandiam
+33,729,6467,Thiagadurgam
+33,729,6470,Tirunavalur
+33,729,6471,Ulundurpet
+33,729,7730,Vanapuram
+33,730,6175,Acharapakkam
+33,730,6176,Chithamur
+33,730,6178,Kattankolathur
+33,730,6180,Lathur
+33,730,6181,Madurantakam
+33,730,6183,St.Thomas Mount
+33,730,6184,Thiruporur
+33,730,6185,Tirukkalukunram
+33,731,6435,Arakkonam
+33,731,6443,Kaveripakkam
+33,731,6449,Timiri
+33,731,6452,Walajapet
+33,732,6433,Alangayan
+33,732,6438,Jolarpet
+33,732,6440,Kandili
+33,732,6444,Madhanur
+33,732,6450,Tiruppattur
+33,733,6387,Kadaiyanallur
+33,733,6388,Kadayam
+33,733,6390,Keelapavoor
+33,733,6391,Kuruvikulam
+33,733,6393,Melaneelithanallur
+33,733,6398,Sankarankovil
+33,733,6399,Shencottah
+33,733,6402,Vasudevanallur
+33,735,6230,Kollidam
+33,735,6231,Kuttalam
+33,735,6234,Sembanar Koil
+33,735,6235,Sirkazhi
+34,598,6486,Karaikal
+34,600,6488,Ariankuppam
+34,600,6489,Ozhukarai
+34,600,6490,Villianur
+35,602,6493,Ferrargunj
+35,602,6496,Prothrapur
+35,603,6498,Campbell Bay
+35,603,6500,Nancowrie
+35,632,6497,Rangat
+36,501,4647,Gudihatnur
+36,501,4649,Indervelly
+36,501,7142,Adilabad Rural
+36,501,7191,Gadiguda
+36,501,7569,Bhoraj
+36,501,7570,Sathnala
+36,501,7571,Sonala
+36,507,4986,Golconda
+36,507,4987,Himayathnagar
+36,507,4988,Khairthabad
+36,507,4995,Tirumalagiry
+36,508,7215,Karimnagar Rural I
+36,509,5069,Kallur
+36,509,5070,Kamepally
+36,509,5082,Nelakondapally
+36,509,5084,Penubally
+36,509,5086,Sathupally
+36,509,5090,Thirumalayapalem
+36,512,5217,Devarakadara
+36,512,5243,Mahbubnagar Rural
+36,512,7219,Moosapet
+36,512,7505,Mohammadabad
+36,512,7581,Koukuntla
+36,513,5283,Kowdipalli
+36,513,5309,Tupran
+36,513,7266,Chilpched
+36,513,7504,Masaipet
+36,514,5320,Chandampet
+36,514,5324,Chityala
+36,514,5331,Gundlapally (Dindi)
+36,514,5336,Kattangoor
+36,514,5355,Nidamanoor
+36,514,5357,Pedda Adiserlapally
+36,514,5365,Thipparthi
+36,514,7583,Gattuppal
+36,514,7584,Gudipally
+36,516,5418,Armur
+36,516,5426,Dharpalle
+36,516,5427,Dichpalle
+36,516,5430,Jakranpalle
+36,516,5433,Kammarapalle
+36,516,5434,Kotgiri
+36,516,5439,Mortad
+36,516,5448,Sirkonda
+36,516,5451,Velpur
+36,516,5452,Yedapalle
+36,516,7587,Aloor
+36,516,7588,Donkeshwar
+36,516,7589,Pothangal
+36,516,7590,Saloora
+36,518,5230,Keshampeta
+36,518,5257,Talakondapalle
+36,518,5538,Shankarpally
+36,522,5698,Raiparthy
+36,680,4666,Mamda
+36,680,4673,Nirmal
+36,680,4681,Tanur
+36,681,5013,Jagtial
+36,681,5020,Kathalapur
+36,681,5050,Velgatoor
+36,681,7572,Bheemaram
+36,681,7573,Endapalli
+36,683,5006,Ellanthakunta
+36,685,5422,Bhiknur
+36,685,5424,Birkoor
+36,685,5437,Madnur
+36,685,5447,Sadasivanagar
+36,685,7576,Dongli
+36,685,7577,Mohammadnagar
+36,685,7578,Palvancha
+36,686,4997,Bheemadevarapalli
+36,686,5005,Elkathurthi
+36,686,5657,Atmakur
+36,687,5659,Bhupalpalle
+36,687,5669,Ghanapur (Mulug)
+36,687,5686,Mogullapalle
+36,687,7574,Kothapallygori
+36,688,5679,Kothagudem
+36,688,5683,Mahbubabad
+36,688,5689,Nallikudur
+36,688,7579,Inugurthy
+36,688,7580,Seerole
+36,689,5658,Bachannapeta
+36,689,5675,Jangaon
+36,689,5694,Palakurthi
+36,689,5697,Raghunathpalle
+36,690,5068,Julurupadu
+36,690,5079,Manugur
+36,690,5081,Mulakalapally
+36,690,5083,Palwancha
+36,690,5088,Tekulapally
+36,691,7502,Chowtakur
+36,691,7591,Nizampet
+36,692,5290,Nanganoor
+36,692,5661,Cheriyal
+36,692,7503,Dhoolmitta
+36,692,7592,Akbarpet- Bhoompally
+36,692,7593,Kukunoorpally
+36,693,7281,Amarachintha
+36,693,7595,Yedula
+36,694,5203,Achampeta
+36,694,5213,Bijinapalle
+36,694,5254,Peddakothapalle
+36,694,5258,Telkapalle
+36,694,5259,Thimmajipeta
+36,694,7283,Charakonda
+36,695,5219,Dharur
+36,695,5227,Itikyal
+36,695,5246,Manopadu
+36,695,5265,Waddepalle
+36,695,7211,Rajoli
+36,695,7286,Kaloor Thimmandoddi
+36,695,7575,Yerravalli
+36,696,5325,Chivvemla
+36,696,5334,Jaji Reddi Gudem (Arvapally)
+36,696,5356,Nuthankal
+36,696,5368,Thungathurthi
+36,696,7293,Chinthalapalem Mallareddygudem
+36,697,5352,Narayanapur
+36,697,5361,Rajapet
+36,697,5362,Ramannapeta
+36,698,5214,Bomraspeta
+36,698,5220,Doulatabad
+36,698,5524,Marpally
+36,698,5542,Yalal
+36,698,7506,Chowdapur
+36,698,7594,Dudyal
+36,699,4644,Dahegaon
+36,699,4660,Kouthala
+36,700,5532,Quthbullapur
+36,700,7220,Dundigal Gandimaisamma
+36,720,5095,Wazeed
+36,720,5667,Eturnagaram
+36,720,7582,Mallampally
+36,721,5216,Damaragidda
+36,721,5250,Narva
+36,721,7585,Kothapalle
+36,721,7586,Gundumal
+37,006,6540,Gm Pora (Trespone)
+37,006,6541,Lungnak
+37,006,69,Sankoo
+37,006,70,Shaker Chaktan
+37,006,7038,Soudh
+37,006,7039,Bhimbat
+37,006,7040,Pashkum
+37,006,7041,Lotsum
+37,006,7042,Barsoo
+37,006,7043,Karsha
+37,006,71,Shargol
+37,006,72,Taisuru
+37,006,73,Zansker
+37,009,6542,Saspol
+37,009,6543,Chuchot
+37,009,6544,Panamic
+37,009,7044,Thiksay
+37,009,7045,Nimoo
+37,009,7046,Rong
+37,009,7047,Rupsho
+37,009,7048,Turtuk
+37,009,7049,Sukerbachan
+37,009,7050,Singay Lalok Wanla
+37,009,94,Durbuk
+37,009,95,Khaltsi
+37,009,96,Kharu
+37,009,98,Deskit
+37,009,99,Nyoma
+37,797,,Sham
+37,798,,Changthang
+37,799,,Nubra
+37,799,701,Bhinmal
+37,800,,Zanskar
+37,801,,Drass
+37,802,,Sankoo

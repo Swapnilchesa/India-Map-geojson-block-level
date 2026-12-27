@@ -144,7 +144,7 @@
     ]);
     const objName = level==="country"?"states":level==="state"?"districts":"blocks";
     let gj = topojson.feature(topoData, topoData.objects[objName]);
-    if (level==="state")    gj.features = gj.features.filter(f=>f.properties.state_lgd===ctx.state_lgd);
+    if (level==="state")    gj.features = gj.features.filter(f=>f.properties.district_lgd != null && f.properties.state_lgd===ctx.state_lgd);
     if (level==="district") gj.features = gj.features.filter(f=>f.properties.state_lgd===ctx.state_lgd && f.properties.district_lgd===ctx.district_lgd);
 
     const byKey = Object.fromEntries(rows.map(r=>[r.key,r]));

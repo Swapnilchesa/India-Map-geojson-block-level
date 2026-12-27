@@ -6,9 +6,9 @@ LGD-keyed, web-optimised TopoJSON for India's three-level admin hierarchy (State
 
 | File | Features | Raw size | Wire (gzip) |
 |---|---:|---:|---:|
-| `topo/states.json` | 36 | 198 KB | ~70 KB |
-| `topo/districts.json` | 780 | 1.66 MB | ~540 KB |
-| `topo/blocks.json` | 6,803 | 5.59 MB | ~1.46 MB |
+| `topo/states.json` | 36 | 204 KB | ~71 KB |
+| `topo/districts.json` | 780 | 1.76 MB | ~560 KB |
+| `topo/blocks.json` | 6,803 | 6.81 MB | ~1549 KB |
 
 jsDelivr auto-serves gzipped when served with `application/json` MIME (which `.json` triggers by extension).
 
@@ -22,23 +22,18 @@ https://cdn.jsdelivr.net/gh/Swapnilchesa/India-Map-geojson-block-level@main/data
 
 Pin a tag for production: replace `@main` with `@v1.0.0` (or a short SHA).
 
-## Attribute schema
+## LGD joins in version 2
 
-```jsonc
-// states
-{ "state_name": "Madhya Pradesh", "state_lgd": "23" }
+[Read the migration and coverage notes](lgd/README.md) before updating. The 27 December 2026 code refresh retains the older geometry. Pin the same commit for all three layers. Do not combine v1 metrics with v2 shapes.
 
-// districts
-{ "state_name": "Madhya Pradesh", "state_lgd": "23",
-  "district_name": "Bhopal",     "district_lgd": "433" }
+| Map level | Property | Example | Contract |
+| --- | --- | --- | --- |
+| State or UT | state_lgd | `"24"` | Two-digit text |
+| District | district_lgd | `"442"` | Three-digit text, nullable |
+| Development block | block_lgd | `"4093"` | Decimal text without padding, nullable |
+| Map polygon | block_shape_id | `"7132399B13323697109777"` | Stable rendering key |
 
-// blocks
-{ "block_name": "Phanda", "block_shape_id": "7132399B...",
-  "state_name": "Madhya Pradesh", "state_lgd": "23",
-  "district_name": "Bhopal",      "district_lgd": "433" }
-```
-
-Every block carries its full LGD parent chain. Client-side drill-down is one `.filter()` per level.
+The example is Bharuch in Gujarat. Resolve metrics through the **state, district and block** tuple to the shape ID used in existing renderers. Exclude null keys before joining. Never assign an unknown area to the closest label. Legacy identifiers are available for migration only.
 
 TopoJSON object names: `topo.objects.states`, `topo.objects.districts`, `topo.objects.blocks`.
 
@@ -61,11 +56,9 @@ Frappe: run `bench build --app <app>` afterwards. React/Angular: place under `pu
 - **Block geometry.** geoBoundaries-style GeoJSON re-parented onto the above districts via centroid-in-polygon spatial join (EPSG:6933 equal-area centroids → EPSG:4326 → `sjoin` within, fallback `sjoin_nearest`).
 - **Simplification.** States at ~0.01° (~1 km), districts at ~0.003° (~300 m), blocks at source resolution. Fine for dashboards; use raw shapefiles for GIS work.
 
-## Known residual gaps
+## Coverage
 
-1. `Preet Vihar` block in Delhi has null `district_lgd` (parent is "Nazul", no LGD in source). Either hardcode override to East Delhi (`0174`) or filter out.
-2. Newly-created districts (MP's Mauganj/Pandhurna/Maihar, Rajasthan 2023 splits) — covered in the district layer (780 districts vs geoBoundaries' 735).
-3. `block_shape_id` preserved for traceability; LGD is the canonical join key.
+See the [full crosswalk](lgd/crosswalk.csv) and [unrepresented LGD records](lgd/missing.csv). A matching name and administrative parent do not certify boundary accuracy.
 
 ## Version
 

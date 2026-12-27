@@ -84,12 +84,12 @@ Markdown spec. Each case: **Prompt**, **Expected behavior**, **Rubric**. Score 0
 
 **Prompt:** "One block in Delhi is missing after drill-down."
 
-**Expected:** Identifies the null `district_lgd` for Preet Vihar. Offers two fixes: hardcode override to East Delhi (`0174`) or filter out.
+**Expected:** Identifies Preet Vihar under the unresolved Nazul parent and excludes the null key from joins.
 
 **Rubric:**
 - [ ] Names the block by name
 - [ ] Explains null parent (Nazul has no LGD)
-- [ ] Offers both fix options
+- [ ] Rejects guessed district and block codes
 
 ## E9 — Workspace label-match
 

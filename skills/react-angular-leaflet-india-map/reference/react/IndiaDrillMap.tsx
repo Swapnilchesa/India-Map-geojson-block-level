@@ -62,7 +62,7 @@ export default function IndiaDrillMap({
       const topo = topoCache.current[topoName];
       const objName = topoName;
       let gj = topoFeature(topo, topo.objects[objName] as GeometryCollection) as GeoJSON.FeatureCollection;
-      if (ctx.level === "state")    gj.features = gj.features.filter((f: any) => f.properties.state_lgd === ctx.state_lgd);
+      if (ctx.level === "state")    gj.features = gj.features.filter((f: any) => f.properties.district_lgd != null && f.properties.state_lgd === ctx.state_lgd);
       if (ctx.level === "district") gj.features = gj.features.filter((f: any) => f.properties.state_lgd === ctx.state_lgd && f.properties.district_lgd === ctx.district_lgd);
 
       const byKey: Record<string, MapRow> = Object.fromEntries(rows.map(r => [r.key, r]));

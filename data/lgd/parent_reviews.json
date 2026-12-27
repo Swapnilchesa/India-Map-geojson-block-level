@@ -1,0 +1,184 @@
+{
+  "7132399B2329559579170": {
+    "block": null,
+    "district": "578",
+    "overlap": 0.96,
+    "source": "Madurai South",
+    "state": "33"
+  },
+  "7132399B24089251740120": {
+    "block": null,
+    "district": "786",
+    "overlap": 0.674,
+    "source": "Yachuli Adc",
+    "state": "12"
+  },
+  "7132399B27416267019841": {
+    "block": "4275",
+    "district": "464",
+    "overlap": null,
+    "source": "Daman",
+    "state": "38"
+  },
+  "7132399B28982365310614": {
+    "block": null,
+    "district": "600",
+    "overlap": 0.95,
+    "source": "Bahour Taluk",
+    "state": "34"
+  },
+  "7132399B29513138163293": {
+    "block": "5784",
+    "district": "738",
+    "overlap": 0.937,
+    "source": "Hosapete",
+    "state": "29"
+  },
+  "7132399B31006971208612": {
+    "block": "3569",
+    "district": "372",
+    "overlap": 0.998,
+    "source": "Dunguripali",
+    "state": "21"
+  },
+  "7132399B33464367196124": {
+    "block": "6939",
+    "district": "627",
+    "overlap": 0.635,
+    "source": "Katra",
+    "state": "01"
+  },
+  "7132399B39685677120839": {
+    "block": "7421",
+    "district": "537",
+    "overlap": 0.978,
+    "source": "GAJENDRAGAD",
+    "state": "29"
+  },
+  "7132399B44404284162095": {
+    "block": "4465",
+    "district": "485",
+    "overlap": 0.935,
+    "source": "Kinwat",
+    "state": "27"
+  },
+  "7132399B48223877218278": {
+    "block": "3617",
+    "district": "642",
+    "overlap": 0.959,
+    "source": "Chhindgarh",
+    "state": "22"
+  },
+  "7132399B49543710994129": {
+    "block": "2129",
+    "district": "223",
+    "overlap": 0.86,
+    "source": "Marauna",
+    "state": "10"
+  },
+  "7132399B51738606879316": {
+    "block": "6573",
+    "district": "254",
+    "overlap": 0.619,
+    "source": "Samulamlan",
+    "state": "14"
+  },
+  "7132399B51791676732169": {
+    "block": "3443",
+    "district": "361",
+    "overlap": 0.979,
+    "source": "Anandapur",
+    "state": "21"
+  },
+  "7132399B54276781109039": {
+    "block": "3620",
+    "district": "376",
+    "overlap": 0.975,
+    "source": "Katekalyan",
+    "state": "22"
+  },
+  "7132399B54848516709624": {
+    "block": "6356",
+    "district": "589",
+    "overlap": 0.967,
+    "source": "Tiruttani",
+    "state": "33"
+  },
+  "7132399B59184346961338": {
+    "block": "4274",
+    "district": "463",
+    "overlap": 0.877,
+    "source": "Diu",
+    "state": "38"
+  },
+  "7132399B60292880358151": {
+    "block": "5509",
+    "district": "517",
+    "overlap": 0.786,
+    "source": "Zarugumalli",
+    "state": "28"
+  },
+  "7132399B60359653147706": {
+    "block": "82",
+    "district": "007",
+    "overlap": 0.512,
+    "source": "Lohai Malhar",
+    "state": "01"
+  },
+  "7132399B73966599949317": {
+    "block": null,
+    "district": "600",
+    "overlap": 0.523,
+    "source": "Yanam Taluk",
+    "state": "34"
+  },
+  "7132399B74756101443290": {
+    "block": "3787",
+    "district": "398",
+    "overlap": 0.938,
+    "source": "Nowgong",
+    "state": "23"
+  },
+  "7132399B81776382826318": {
+    "block": null,
+    "district": "600",
+    "overlap": 0.936,
+    "source": "Ozhukarai Taluk",
+    "state": "34"
+  },
+  "7132399B83929848076641": {
+    "block": "4276",
+    "district": "465",
+    "overlap": 0.946,
+    "source": "Dadra & Nagar Haveli",
+    "state": "38"
+  },
+  "7132399B88490942146613": {
+    "block": "7319",
+    "district": "712",
+    "overlap": 0.438,
+    "source": "Kangchup Geljang",
+    "state": "14"
+  },
+  "7132399B92428559983979": {
+    "block": "814",
+    "district": "118",
+    "overlap": 0.981,
+    "source": "Kheragarh",
+    "state": "09"
+  },
+  "7132399B93872861852245": {
+    "block": "2130",
+    "district": "223",
+    "overlap": 0.826,
+    "source": "Nirmali",
+    "state": "10"
+  },
+  "7132399B97978305246297": {
+    "block": "100",
+    "district": "010",
+    "overlap": 0.72,
+    "source": "Balakote",
+    "state": "01"
+  }
+}

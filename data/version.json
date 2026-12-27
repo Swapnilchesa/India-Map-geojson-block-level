@@ -1,17 +1,46 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "as_of": "2026-04",
-  "lgd_refresh": "2025-02",
-  "feature_counts": { "states": 36, "districts": 780, "blocks": 6803 },
+  "lgd_refresh": "2026-12-27",
+  "feature_counts": {
+    "states": 36,
+    "districts": 780,
+    "blocks": 6803
+  },
   "sizes_bytes": {
-    "states.json": 202762,
-    "districts.json": 1696220,
-    "blocks.json": 5724029
+    "states.json": 203610,
+    "districts.json": 1762477,
+    "blocks.json": 6809712
   },
   "schema": {
-    "states": ["state_name", "state_lgd"],
-    "districts": ["state_name", "state_lgd", "district_name", "district_lgd"],
-    "blocks": ["block_name", "block_shape_id", "state_name", "state_lgd", "district_name", "district_lgd"]
+    "states": [
+      "state_name",
+      "state_lgd",
+      "legacy_state_id"
+    ],
+    "districts": [
+      "state_name",
+      "state_lgd",
+      "district_name",
+      "district_lgd",
+      "legacy_state_id",
+      "source_district_name",
+      "legacy_district_id"
+    ],
+    "blocks": [
+      "block_name",
+      "block_shape_id",
+      "state_name",
+      "state_lgd",
+      "district_name",
+      "district_lgd",
+      "legacy_state_id",
+      "source_district_name",
+      "legacy_district_id",
+      "source_block_name",
+      "block_lgd",
+      "block_match"
+    ]
   },
   "object_names": {
     "states": "topo.objects.states",
@@ -19,6 +48,12 @@
     "blocks": "topo.objects.blocks"
   },
   "known_gaps": [
-    "Delhi Preet Vihar block: district_lgd null (parent 'Nazul' has no LGD)"
-  ]
+    "Four district shapes have no current LGD match. See lgd/crosswalk.csv.",
+    "2294 block shapes have no confirmed development block code.",
+    "Boundary vintage is unchanged. See lgd/missing.csv for LGD units without a matched shape."
+  ],
+  "matched": {
+    "districts": 776,
+    "blocks": 4509
+  }
 }

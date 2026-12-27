@@ -6,6 +6,8 @@ license: MIT
 
 # Power BI — India drill-down map
 
+**LGD v2.** Use two-digit state and three-digit district strings. Resolve unpadded block LGD codes within that parent pair via data/lgd/crosswalk.csv. Pass the resulting block_shape_id to the renderer unchanged. Exclude unassigned keys and show unmapped totals. Pin all layers to the same version.
+
 Self-contained skill for a 3-level (State → District → CD Block) choropleth in Power BI. Two paths:
 
 1. **PBIP-generator path** — scaffolding a full `.pbip` project from a BRD/wireframe (interop with the existing `pbip-generator` skill).

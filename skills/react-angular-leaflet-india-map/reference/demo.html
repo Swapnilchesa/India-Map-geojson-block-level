@@ -54,7 +54,7 @@
       const name = ctx.level==="country"?"states":ctx.level==="state"?"districts":"blocks";
       const t = await topo(name);
       let gj = topojson.feature(t, t.objects[name]);
-      if (ctx.level==="state")    gj.features = gj.features.filter(f=>f.properties.state_lgd===ctx.state_lgd);
+      if (ctx.level==="state")    gj.features = gj.features.filter(f=>f.properties.district_lgd != null && f.properties.state_lgd===ctx.state_lgd);
       if (ctx.level==="district") gj.features = gj.features.filter(f=>f.properties.state_lgd===ctx.state_lgd && f.properties.district_lgd===ctx.district_lgd);
 
       const keyProp = ctx.level==="district"?"block_shape_id":ctx.level==="state"?"district_lgd":"state_lgd";

@@ -21,6 +21,7 @@ Star schema. One fact, three dims, one optional reference dim.
 | Column | Type | Notes |
 |---|---|---|
 | `block_shape_id` | Text | PK |
+| `block_lgd` | Text | Nullable development block code, scoped to state and district |
 | `district_lgd` | Text | FK to dim_district |
 | `block_name` | Text |  |
 
