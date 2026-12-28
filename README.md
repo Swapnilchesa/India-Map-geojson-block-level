@@ -2,7 +2,7 @@
 
 LGD-keyed TopoJSON for India's State → District → CD Block hierarchy, bundled with three AI-agent skills that build drill-down maps across three very different stacks.
 
-**Breaking LGD update** · [Migration guide and coverage](data/lgd/README.md). As of 27 December 2026, 776 of 780 district shapes and 4,509 of 6,803 block shapes have a directory match. Unresolved codes are null. The original polygon IDs are retained.
+**Breaking LGD update** · [Migration guide and coverage](data/lgd/README.md). As of 27 December 2026, 776 of 780 district shapes and 4,863 of 6,803 block shapes have a directory match. Unresolved codes are null. The original polygon IDs are retained.
 
 ## What's inside
 

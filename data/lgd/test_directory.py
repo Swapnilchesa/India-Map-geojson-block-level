@@ -46,8 +46,31 @@ class Geography(unittest.TestCase):
                 key = p["district_lgd"], p["block_lgd"]
                 self.assertNotIn(key, mapped)
                 mapped.add(key)
-        self.assertEqual(len(mapped), 4509)
+        self.assertEqual(len(mapped), 4863)
         self.assertEqual(len({p["block_shape_id"] for p in self.blocks}), 6803)
+
+    def test_boundary_queue(self):
+        with (DATA / "lgd/boundary_evidence.csv").open(encoding="utf-8") as stream:
+            evidence = list(csv.DictReader(stream))
+        self.assertEqual(len(evidence), 2298)
+        blocks = {p["block_shape_id"]: p for p in self.blocks
+                  if not p["block_lgd"] or p["block_match"] == "boundary"}
+        self.assertEqual(len(blocks), 2294)
+        self.assertEqual(sum(p["block_match"] == "boundary" for p in blocks.values()), 354)
+        for r in evidence:
+            if r["level"] == "district":
+                self.assertIn(r["decision"], {"partial", "zero_code", "inactive"})
+                continue
+            p = blocks.pop(r["block_shape_id"])
+            self.assertEqual(r["source"], p["source_block_name"].strip())
+            if r["decision"] == "boundary":
+                self.assertGreaterEqual(min(float(r["source_share"]), float(r["reference_share"])), .8)
+                self.assertGreaterEqual(float(r["similarity"]), 80)
+                self.assertEqual((r["ref_state"], r["ref_district"], r["ref_block"]),
+                                 (p["state_lgd"], p["district_lgd"], p["block_lgd"]))
+            else:
+                self.assertIsNone(p["block_lgd"])
+        self.assertFalse(blocks)
 
     def test_regressions(self):
         districts = {p["district_name"]: p["district_lgd"] for p in self.districts}

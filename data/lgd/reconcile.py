@@ -70,6 +70,10 @@ def reconcile(districts, blocks, write=False):
     states, names, census, units = directory(districts, blocks)
     aliases = json.loads((HERE / "district_aliases.json").read_text())
     reviews = json.loads((HERE / "parent_reviews.json").read_text())
+    with (HERE / "boundary_evidence.csv").open(encoding="utf-8") as stream:
+        evidence = [r for r in csv.DictReader(stream) if r["decision"] == "boundary"]
+    spatial = {r["block_shape_id"]: r for r in evidence}
+    check(len(spatial) == len(evidence), "Duplicate boundary decision")
     assigned, parents, shapes = set(), {}, set()
     reports, pending = [], defaultdict(list)
     outputs = {}
@@ -122,6 +126,7 @@ def reconcile(districts, blocks, write=False):
             pending[s, d, code].append(p)
 
     check(reviews.keys() <= shapes, "Unused parent review")
+    reserved = {k for (_, _, k), group in pending.items() if k and len(group) == 1}
     for (s, d, code), group in pending.items():
         for p in group:
             # A duplicated name within a district cannot establish a unique shape.
@@ -134,11 +139,24 @@ def reconcile(districts, blocks, write=False):
                 status = "reviewed_parent"
             elif matched and normal(p["source_block_name"]) != normal(units[s, d, matched]):
                 status = "alias"
+            row = spatial.pop(p["block_shape_id"], None)
+            if row:
+                target = row["ref_block"]
+                check(not matched and target and target not in reserved, row)
+                check((s, d) == (row["ref_state"], row["ref_district"]), row)
+                check(row["source"] == p["source_block_name"].strip(), row)
+                check(normal(row["ref_name"]) == normal(units[s, d, target]), row)
+                check(min(float(row["source_share"]), float(row["reference_share"])) >= .8
+                      and float(row["similarity"]) >= 80, row)
+                matched, status = target, "boundary"
+                reserved.add(target)
+                assigned.add((s, d, target))
             p.update(block_lgd=matched, block_match=status,
                      block_name=units[s, d, matched] if matched else p["source_block_name"])
             reports.append(["block", p["legacy_state_id"], p["legacy_district_id"],
                             p["source_district_name"].strip(), p["block_shape_id"],
                             p["source_block_name"].strip(), s, d, matched, status])
+    check(not spatial, "Unused boundary decision")
     for path, obj in layers.items():
         outputs[path] = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
     outputs[HERE / "crosswalk.csv"] = table(
