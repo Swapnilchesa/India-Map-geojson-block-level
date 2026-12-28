@@ -192,7 +192,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 01,627,6940,Panthal
 01,627,6942,Jig Bagli
 01,627,6944,Gulab Garh
-02,015,136,Jhandutta
 02,015,7089,Shree Naina Devi
 02,016,138,Bhatiyat
 02,016,139,Bharmour
@@ -209,7 +208,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 02,018,7496,Badoh
 02,018,7561,Surani
 02,019,167,Pooh
-02,020,168,Anni
 02,020,171,Naggar
 02,020,7507,Bhunter
 02,021,173,Lahaul
@@ -248,8 +246,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 03,028,231,Rampura
 03,028,232,Sangat
 03,028,7333,Goniana
-03,029,235,Kot Kapura
-03,030,238,Khamano
 03,030,239,Khera
 03,030,240,Sirhind
 03,031,244,Ghall Khurd
@@ -318,7 +314,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 03,609,214,Gandiwind-9
 03,609,217,Khadur-Sahib-10
 03,609,219,Naushehra Pannuan-11
-03,609,220,Patti-14
 03,609,222,Tarn Taran-12
 03,609,224,Valtoha-15
 03,609,7609,Nagoke
@@ -335,13 +330,10 @@ state_lgd,district_lgd,block_lgd,lgd_name
 05,045,355,Dhauladevi
 05,045,357,Hawalbag
 05,045,358,Lamgara
-05,045,360,Syaldey
 05,045,361,Takula
 05,045,362,Tarikhet
-05,046,364,Garur
 05,046,365,Kapkote
 05,047,366,Dasholi
-05,047,369,Ghat
 05,049,382,Raipur
 05,049,383,Sahaspur
 05,050,385,Bahadrabad
@@ -367,7 +359,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 05,054,422,Augustmuni
 05,055,425,Bhilangna
 05,055,426,Chamba
-05,055,427,Deoprayag
 05,055,428,Jakhnidhar
 05,055,429,Jaunpur
 05,055,433,Thauldhar
@@ -391,7 +382,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 06,064,496,Matannail
 06,064,497,Salhawas
 06,064,7357,Machhrauli
-06,065,502,Pillukhera
 06,065,7096,Ujhana
 06,066,508,Pundri
 06,066,509,Rajound
@@ -413,7 +403,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 06,070,527,Barwala
 06,070,528,Morni
 06,070,529,Pinjore
-06,071,533,Madlauda
 06,071,7023,Sanauli Khurd
 06,072,537,Jatusana
 06,072,538,Khol At Rewari
@@ -451,24 +440,18 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,086,573,Srinagar
 08,086,7382,Ajmer Rural
 08,086,7641,Badlya
-08,087,579,Laxmangarh
 08,087,587,Umren
-08,087,7391,Malkheda
 08,087,7636,Mubarikpur
 08,087,7710,Kherli-Sonkhar
-08,088,6822,Gangar Talai
-08,088,6827,Arthuna
 08,088,6828,Talwara
 08,088,7547,Chhoti Sarwa
 08,088,7634,Doongara Chota
 08,088,7638,Naharpura
 08,088,7639,Saredi Badi
-08,089,596,Anta
 08,089,598,Baran (Full)
 08,089,7635,Kelvada
 08,089,7637,Nahargrah
 08,090,605,Baytoo
-08,090,6844,Dhanau
 08,090,7472,Panyla Kla
 08,090,7473,Fagliya
 08,090,7474,Aadel
@@ -480,7 +463,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,090,7642,Bishala
 08,090,7711,Mangta
 08,091,618,Sewar
-08,091,7402,Uchain
 08,092,630,Suwana
 08,092,7646,Pholiya Kalan
 08,092,7649,Khajoori
@@ -496,7 +478,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,094,7652,Khatkad
 08,094,7653,Lakheri
 08,095,644,Bhainsrorgarh
-08,095,647,Chittorgarh
 08,096,7667,Sardarshahar Purav
 08,096,7668,Churu Uttar
 08,096,7669,Bhanipura
@@ -517,7 +498,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,099,7656,Padwa
 08,100,7658,Shri Ganganagar Dakshin
 08,100,7662,Rajiyasar
-08,101,6616,Tibbi
 08,101,7661,Rajpura 8 Bhd
 08,101,7663,Pallu
 08,101,7664,Hanumangarh Junction
@@ -539,7 +519,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,103,7666,Rajmathai Hq Phalsund
 08,103,7718,Ramgad
 08,104,702,Jalore
-08,104,7453,Bagoda
 08,104,7454,Sarnau
 08,104,7672,Bhadrajun
 08,104,7679,Sarwana
@@ -557,7 +536,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,106,7675,Gothra
 08,106,7717,Gudhagaudji
 08,107,6718,Bawadi
-08,107,6831,Sekhala
 08,107,6852,Peepad Sahar
 08,107,726,Mandor
 08,107,7459,Chamu
@@ -581,7 +559,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,109,736,Khairabad
 08,109,739,Sultanpur
 08,109,7674,Chechat
-08,110,6857,Khinvsar
 08,110,7383,Bherunda
 08,110,7684,Deh
 08,110,7689,Merta Road-Gotan
@@ -595,7 +572,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,112,626,Mandalgarh
 08,112,6819,Bijoliya
 08,112,7419,Badnor
-08,112,7463,Delwada
 08,112,7713,Charbhuja Hq Gadhbore
 08,113,7694,Vazeerpur
 08,113,770,Gangapur City
@@ -607,17 +583,14 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,114,7701,Balaran
 08,114,7703,Dhod Gramin
 08,114,7708,Ramgarh Shekhawati
-08,114,776,Khandela
 08,114,779,Piprali
 08,115,7702,Bhawri
 08,115,7705,Mandar
 08,115,7720,Kalandri
 08,116,566,Arain
 08,116,7696,Pachewar
-08,116,788,Newai
 08,117,6849,Sayra
 08,117,6850,Phalasiya
-08,117,6851,Rishbhdeo
 08,117,7114,Kurabad
 08,117,7386,Nayagaon
 08,117,7548,Devla
@@ -626,7 +599,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 08,117,7704,Klyanpur
 08,117,7706,Nai
 08,117,7707,Ogana
-08,117,792,Bargaon
 08,117,793,Bhinder
 08,629,7466,Dalot
 08,629,7467,Dhamotar
@@ -1025,7 +997,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 09,159,1308,Ramia Behar
 09,160,1309,Dudhahi
 09,160,1310,Fazilnagar
-09,160,1312,Kaptainganj
 09,160,1313,Kasaya
 09,160,1315,Motichak
 09,160,1316,Nebua Naurangia
@@ -1060,7 +1031,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 09,166,1360,Barnahal
 09,166,1361,Bewar
 09,166,1363,Jageer
-09,166,1366,Kuraoli
 09,166,1368,Sultanganj
 09,167,1369,Baldeo
 09,167,1370,Chaumuha
@@ -1254,57 +1224,23 @@ state_lgd,district_lgd,block_lgd,lgd_name
 09,660,1430,Kandhla
 09,660,1437,Thana Bhawan
 09,661,1136,Simbhawali
-10,188,1628,Kursakanta
-10,188,1632,Sikty
-10,190,1649,Chandan
-10,190,1651,Fullidumar
-10,191,1657,Ballia
-10,191,1663,Chhaurahi
-10,191,1665,Gadhpura
 10,191,1666,Khodawandpur
-10,191,1669,Nawkothi
-10,191,1671,Samho Akha Kurha
 10,193,1690,Ara
-10,194,1703,Brahmpur
-10,194,1707,Chougain
-10,195,1720,Gaurabauram
-10,195,1725,Keotirunway
 10,195,1728,Kusheswar Asthan East
-10,196,1734,Bankey Bazar
 10,196,1741,Gaya Town
-10,196,1745,Khizarsarai
-10,196,1749,Mohra
-10,196,1752,Sherghatty
-10,196,1754,Tekari
-10,197,1762,Kataiya
-10,197,1765,Panchdeori
-10,197,1766,Phulwariya
-10,197,1767,Sidhwaliya
 10,198,1772,Gidhor
 10,198,1777,Laxmipur
-10,203,1824,Kochadhaman
-10,204,1829,Channan
 10,205,1838,Gamhariya
-10,205,1839,Ghelarh
-10,205,1844,Purani
 10,205,1847,Udakishunganj
 10,206,1861,Laukaha (Khutauna)
 10,206,1864,Rahika
-10,207,1870,Bariyarpur
 10,207,1874,Munger Sadar
-10,207,1877,Tetiabambar
-10,208,1880,Bochahan
 10,208,1887,Motipur
 10,208,1888,Muraul
 10,208,1889,Mushahari
 10,209,1896,Biharsharif
-10,210,1918,Kawakole
-10,210,1919,Mescaur
-10,211,1928,Bagaha-I
 10,211,1929,Bagaha-Ii
-10,211,1938,Mainatand
 10,212,1946,Athamalgola
-10,212,1949,Belchchi
 10,212,1952,Daniyawan
 10,212,1954,Dinapur
 10,212,1956,Fatuha
@@ -1313,35 +1249,12 @@ state_lgd,district_lgd,block_lgd,lgd_name
 10,212,7566,Patna Sadar - Patliputra
 10,212,7567,Patna Sadar - Patna City
 10,212,7568,Patna Sadar - Didarganj
-10,213,1971,Banjariya
 10,213,1974,Chawradano
-10,213,1975,Chiraiya
-10,213,1994,Tetariya
-10,214,2002,Dagraua
-10,214,2008,Rupouli
 10,215,2020,Nawhatta
 10,215,2024,Sanjhouli
 10,215,2027,Surajpura
-10,216,2029,Banma Itahari
-10,216,2035,Sattar Kattaiya
-10,216,2038,Sour Bazar
 10,217,2039,Bibhutipur
-10,218,2061,Chhapra
-10,218,2066,Isuapur
-10,218,2071,Marhaurah
-10,220,2085,Dumari Katsari
-10,220,2086,Piprahi
 10,220,2089,Tariyani
-10,221,2092,Bathanaha
-10,221,2094,Bokhra
-10,221,2095,Choraut
-10,221,2103,Runnisaidpur
-10,224,2139,Chehrakala
-10,224,2141,Garaul
-10,224,2147,Patedhi Belsar
-10,224,2151,Sahdei Buzurg
-10,611,6507,Kapri
-10,611,6508,Sonbhadra-Bansi-Surajpur
 11,225,2153,Nandok
 11,225,6532,Khamdong
 11,225,6534,Rakdong Tintek
@@ -1379,7 +1292,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 12,230,2169,Anini-Mepi
 12,230,7027,Anelih Arzu
 12,230,7028,Etalin Malinye
-12,231,2172,Bameng
 12,231,2174,Chayangtajo
 12,231,2180,Seppa
 12,231,7071,Bana
@@ -1388,11 +1300,8 @@ state_lgd,district_lgd,block_lgd,lgd_name
 12,231,7345,Sawa
 12,231,7539,Lada
 12,232,2186,Mebo
-12,232,7053,Pasighat
-12,232,7054,Ruksin
 12,232,7544,Bilat
 12,233,2193,Damin
-12,233,2195,Koloriang
 12,233,2196,Nyapin
 12,233,7079,Sangram
 12,233,7080,Sarli
@@ -1403,8 +1312,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 12,234,2214,Tezu
 12,234,2216,Wakro
 12,235,2218,Hunli-Kronli
-12,235,2222,Roing
-12,235,7052,Dambuk
 12,236,2225,Hong-Hari
 12,236,2233,Ziro-I
 12,236,2236,Ziro-Ii
@@ -1443,7 +1350,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 12,241,6801,Baririjo
 12,241,6803,Siyum
 12,241,7538,Taksing
-12,242,2287,Dirang
 12,242,2289,Kalaktang
 12,242,2294,Thrizino
 12,242,6804,Nafra
@@ -1497,7 +1403,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 13,244,7564,East Dimapur
 13,244,7565,West Dimapur
 13,245,2320,Kohima
-13,246,2328,Ongpangkong(North)
 13,246,2329,Ongpangkong(South)
 13,247,2331,Mon
 13,248,2339,Phek
@@ -1540,9 +1445,7 @@ state_lgd,district_lgd,block_lgd,lgd_name
 14,714,7311,Haochong
 14,717,7308,Sahamphung Td Block
 15,261,2390,Thingsulthliah
-15,263,2395,Thingdawl
 15,264,2396,Bungtlang South
-15,265,2400,Bunghmun
 15,265,7545,Tlabung
 15,266,7546,Kawrtethawveng
 16,269,2411,Chawmanu
@@ -1626,7 +1529,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,282,2516,Palonghat
 18,282,2517,Rajabazar
 18,282,2521,Tapang
-18,282,2522,Udharbond
 18,282,7597,Rongpur
 18,283,2523,Bechimari
 18,283,2527,Dalgaon-Sialmari
@@ -1634,7 +1536,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,283,2535,Pachim-Mangaldai
 18,283,2537,Pub-Mangaldai
 18,283,6553,Khoirabari
-18,284,2544,Sissiborgaon
 18,284,2545,Bordoloni
 18,284,2547,Machkhowa
 18,284,2548,Murkongselek
@@ -1659,7 +1560,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,287,2573,Paikan
 18,287,2574,Dudhnoi
 18,287,2576,Sri Suryagiri
-18,287,2577,Rongjuli
 18,288,2578,Golaghat Central
 18,288,2579,Golaghat East
 18,288,2580,Dergaon South
@@ -1667,7 +1567,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,288,2582,Golaghat West
 18,288,2583,Gomariguri
 18,288,2584,Dergaon North
-18,288,2585,Morongi
 18,289,2588,Katlicherra
 18,289,2590,South Hailakandi
 18,290,2591,East Teok
@@ -1733,7 +1632,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,298,2680,Borbhag
 18,298,2682,Madhupur
 18,298,2684,Paschim Nalbari
-18,298,2687,Tihu
 18,298,7601,Ghograpar
 18,299,2688,Diyang Valley
 18,299,2689,Diyungbra
@@ -1760,8 +1658,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,612,2505,Sidli-Chirang
 18,612,7151,Manikpur Part
 18,616,2494,Gobardhana
-18,616,2496,Jalah
-18,616,2676,Barama
 18,616,2681,Dhamdhama
 18,617,6548,Odalguri
 18,617,6549,Bhergaon
@@ -1793,42 +1689,18 @@ state_lgd,district_lgd,block_lgd,lgd_name
 18,710,2626,Socheng
 18,739,2489,Bajali
 18,739,2491,Bhabanipur
-18,756,2608,Goreswar
 18,756,2683,Nagrijuli
 19,304,2763,Kultali
 19,304,2770,Pathar Pratima
-19,305,2783,Khatra-I
-19,305,2788,Raipur-I
 19,308,2853,Mekliganj
 19,310,2874,Hili
-19,310,2876,Kushmandi
-19,312,2887,Arambagh
-19,312,2891,Chinsurah-Magrah
-19,312,2901,Pursurah
-19,312,2903,Sirampur-Uttarpara
 19,313,2909,Bally-Jagacha
 19,314,7483,Banarhat
 19,314,7484,Kranti
-19,316,2932,Bamongola
-19,316,2938,Harishchandrapur-I
-19,316,2939,Harishchandrapur-Ii
 19,316,2944,Old Malda
-19,317,2952,Deshapran
 19,317,2959,Mahishadal
-19,317,2964,Panskura-I
-19,317,2965,Patashpur-I
-19,317,2966,Patashpur-Ii
-19,317,2969,Shahid Matangini
 19,319,3004,Bhagabangola-Ii
-19,319,3016,Murshidabad-Jiagunj
-19,319,3024,Shamsherganj
-19,703,2987,Jambani
 20,323,3073,Giddhor
-20,323,3074,Shaligram Ram Narayanpur Alias Hunterganj
-20,323,3077,Lawalong
-20,323,3078,Pathalgada
-20,324,3084,Karown
-20,324,6623,Sonaraithari
 20,325,3090,Baghmara
 20,325,3092,Dhanbad
 20,325,3093,Govindpur
@@ -1836,27 +1708,16 @@ state_lgd,district_lgd,block_lgd,lgd_name
 20,325,6642,Purvi Tundi
 20,325,7111,Kaliasol
 20,326,3099,Gopikander
-20,326,3103,Masaliya
-20,326,3107,Sikaripara
-20,327,3108,Bahragora
-20,327,6633,Gurabanda
 20,328,3125,Manjhiaon
 20,328,3126,Meral
 20,328,7366,Bargad
 20,329,3137,Gandey
 20,329,3141,Pirtand
-20,330,3146,Meharma
-20,330,3148,Poraiyahat
-20,330,6641,Basantray
-20,331,6625,Albert Ekka
 20,332,3165,Bishnugarh
-20,332,3166,Chouparan
 20,332,3176,Sadar
 20,332,6708,Katkamdag
 20,332,6711,Chalkusha
 20,335,7365,Saryu
-20,337,3200,Littipara
-20,337,3202,Pakur
 20,338,3207,Medininagar
 20,338,3211,Lesliganj
 20,338,6644,Mohamadganj
@@ -1865,9 +1726,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 20,341,3247,Gamharia
 20,341,3252,Rajnagar
 20,341,3253,Seraikella
-20,342,3260,Thethaitanger
-20,342,6613,Bansjore
-20,343,3264,Goelkera
 20,343,3270,Manjhgaon
 20,606,3218,Arki
 21,344,3283,Talacher
@@ -1891,7 +1749,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 21,349,3329,Boudh
 21,349,3330,Harabhanga
 21,350,3335,Banki- Dampara
-21,350,3336,Baranga
 21,350,3338,Kantapada
 21,350,3344,Tangi Choudwar
 21,351,3346,Barkote
@@ -1903,16 +1760,13 @@ state_lgd,district_lgd,block_lgd,lgd_name
 21,353,3357,Gosani
 21,353,3358,Gumma
 21,353,3361,Nuagada
-21,354,3364,Aska
 21,354,3365,Beguniapada
 21,354,3366,Bellaguntha
 21,354,3369,Chatrapur
 21,354,3370,Chikiti
 21,354,3374,Hinjilicut
-21,354,3377,Khallikote
 21,354,3378,Kukudakhandi
 21,354,3379,Patrapur
-21,354,3380,Polosara
 21,354,3381,Purushottampur
 21,354,3382,Rangeilunda
 21,354,3383,Sanakhemundi
@@ -1955,13 +1809,10 @@ state_lgd,district_lgd,block_lgd,lgd_name
 21,363,3479,Semiliguda
 21,364,3481,Khairaput
 21,364,3482,Korukonda
-21,365,3487,Badasahi
-21,365,3489,Bangriposi
 21,365,3490,Baripada
 21,365,3491,Betnoti
 21,365,3492,Bijatala
 21,365,3494,Gopabandhunagar
-21,365,3496,Joshipur
 21,365,3500,Kuliana
 21,365,3501,Kusumi
 21,365,3502,Morada
@@ -1974,12 +1825,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 21,366,3517,Nabarangpur
 21,366,3518,Nandahandi
 21,366,3519,Papadahandi
-21,366,3522,Umerkote
 21,367,3523,Bhapur
-21,367,3526,Khandapara
 21,369,3541,Kanas
 21,370,3547,Bissamcuttack
-21,370,3551,Kalyansingpur
 21,370,3552,Kasipur
 21,370,3553,Kolnara
 21,370,3556,Ramanaguda
@@ -1991,62 +1839,39 @@ state_lgd,district_lgd,block_lgd,lgd_name
 21,372,3570,Sonepur
 21,372,3572,Ullunda
 21,373,3573,Balisankara
-21,373,3574,Bargaon
 21,373,3576,Bonaigarh
 21,373,3580,Kuarmunda
 21,373,3585,Nuagaon
-21,373,3586,Rajgangpur
 21,373,3587,Subdega
 21,373,3589,Tangarpali
-22,374,3591,Bakawand
 22,375,3604,Belha
 22,376,3619,Geedam
 22,376,3622,Kuwakonda
-22,377,3628,Nagari
 22,379,3642,Bamhindih
-22,380,3656,Patthalgaon
-22,380,3657,Pharsabahar
-22,381,3661,Durgukondal
 22,381,3663,Koilebeda
 22,382,3668,S.Lohara
-22,383,3673,Podi Uparoda
 22,384,3676,Khadgawana
-22,385,3679,Bagbahara
 22,386,3685,Dharamjaigarh
 22,386,3689,Pussore
 22,387,3700,Dharsiwa
-22,388,3712,Dongarghar
-22,389,3719,Batauli
-22,389,3734,Udaipur
-22,636,3615,Bhopal Patnam
 22,636,3624,Usoor
 22,637,3601,Orchha(Abhujmad)
-22,643,3596,Keshkal
-22,643,3602,Pharasgaon
-22,645,3698,Chhurra
 22,645,3701,Fingeshwar
 22,645,3702,Gariyaband
 22,646,3634,Dondilohara
-22,648,3725,Odagi
 22,649,3721,Kusmi
 22,649,3730,Ramchandrapur
 22,734,3605,Gaurella-1
 22,734,3606,Gaurella-2
-22,760,3676,Khadgawana
 22,761,3708,A.Chowki (Td)
-22,761,3714,Manpur (Td)
 22,761,3715,Mohala (Td)
-22,762,3644,Dabhara
-23,390,3739,Pushprajgarh
 23,393,3755,Newali
 23,393,3759,Sendhawa
-23,394,3767,Ghoradongri
 23,395,3776,Raon
 23,396,3778,Phanda
 23,398,3781,Bada Malehara
 23,398,3782,Barigarh
 23,398,3786,Lavkush Nagar
-23,400,3805,Pathariya
 23,403,3817,Bagh
 23,403,3824,Nalchha
 23,403,3825,Nisarpur
@@ -2065,13 +1890,10 @@ state_lgd,district_lgd,block_lgd,lgd_name
 23,409,3857,Narmadapuram
 23,409,3858,Kesla
 23,410,3865,Sanwer
-23,411,3868,Majhouli
 23,413,3887,Dheemerkheda
 23,413,3888,Katni
-23,414,3891,Barwah
 23,414,3892,Bhagvanpura
 23,414,3894,Gogawan
-23,414,3899,Ziranya
 23,415,3901,Bijadandi
 23,415,3902,Ghughri
 23,415,3904,Mawai
@@ -2079,70 +1901,47 @@ state_lgd,district_lgd,block_lgd,lgd_name
 23,417,3918,Pahadgarh
 23,418,3921,Babai Chichali
 23,418,3922,Chawarpatha
-23,418,3926,Sainkheda
 23,420,3931,Gunour
 23,421,3938,Obaidallaganj
 23,421,3939,Sanchi
-23,422,3947,Zirapur
 23,424,3954,Gangev
 23,424,3960,Rewa
-23,425,3969,Malthone
 23,426,3980,Sohawal
-23,428,3989,Dhanaura
 23,428,3990,Kahnapas(Ghansaur)
 23,429,3996,Burhar
 23,430,4003,Moman Badodia
-23,432,4013,Khaniadhana
 23,433,4024,Sidhi
 23,638,4020,Devsar
 23,638,4026,Baidhan
-23,639,3874,Bhabra
 23,639,3877,Katthiwada
-23,639,3882,Sondwa
 23,639,3884,Udaigarh
-23,667,4001,Barod
 24,438,4049,Ahmadabad City
-24,439,4070,Saverkundla
 24,440,4071,Anand
-24,441,4082,Dantivada
 24,441,7605,Ogad
 24,441,7615,Hadad
 24,445,4111,Dahod
-24,445,4112,Devgad Bariya
 24,445,7613,Sukhsar
 24,445,7616,Govind Guru Limdi
 24,446,4120,Kalol
 24,447,4125,Jamnagar
 24,448,4136,Malia
 24,450,7618,Fagvel
-24,451,4166,Bechraji
-24,451,4170,Satlasna
-24,452,4175,Dediyapada
 24,452,7611,Chikda
-24,453,4179,Chikhali
-24,453,4183,Vansda
-24,454,4192,Morvahadaf
-24,455,7120,Sankheshwar
 24,457,7133,Vinchhiya
 24,459,4236,Mandvi
 24,459,4242,Suratcity
 24,459,7610,Areth
 24,459,7620,Ambika
-24,461,4266,Shinor
 24,461,4267,Vadodara(City And Rural)
-24,461,4268,Waghodia
 24,462,7614,Nana Pondha
 24,641,7622,Ukai
 24,668,4257,Chhota Udepur
-24,668,4261,Kawant
-24,668,4262,Naswadi
 24,668,7617,Kadval
 24,669,7604,Godhar
 24,669,7612,Kothmba
 24,672,7619,Shamlaji
 24,672,7621,Sathamba
 24,675,7158,Girgadhda
-24,676,4050,Barvala
 24,789,,Vav-Tharad
 24,789,4080,Bhabhar
 24,789,4084,Deodar
@@ -2152,94 +1951,35 @@ state_lgd,district_lgd,block_lgd,lgd_name
 24,789,7135,Suigam
 24,789,7602,Rah
 24,789,7603,Dharnidhar
-27,466,4277,Akole
 27,466,4281,Ahilyanagar
-27,466,4285,Rahata
-27,468,4300,Anjangaon S
-27,468,4302,Chandur Ril
-27,468,4303,Chandur Bz
-27,468,4306,Dhamangaon Ril
 27,468,4309,Nandgaon Kh
 27,468,4310,Tiwsa
 27,469,4312,Chhatrapati Sambhajinagar
-27,469,4314,Kanand
-27,469,4315,Khultabad
-27,470,4321,Ambajogai
 27,470,4323,Beed
-27,470,4327,Majalgaon
-27,470,4328,Parali V .
-27,470,4330,Shirur ( Ka )
 27,472,4341,D. Raja
-27,473,4353,Bhadrawati
-27,473,4361,Nagbhid
 27,473,4364,Saoli
-27,474,4369,Shindkhede
-27,475,4373,Bhamaragad
-27,475,4375,Desaiganj (Wadsa)
-27,476,4386,Gondia
-27,477,4392,Basmat
-27,478,4399,Bodwad
 27,478,4406,Muktainagar
-27,479,4415,Jafrabad
-27,480,4419,Ajara
 27,480,4420,Gagan Bavada
-27,480,4424,Hatkanangale
 27,480,4426,Karveer
-27,481,4431,Ahemadpur
-27,484,4444,Bhivapur
-27,484,4446,Kalmeshwar
-27,484,4450,Mouda
 27,484,4451,Nagpur
-27,484,4455,Saoner
 27,485,4467,Mahur
-27,485,4468,Modkhed
-27,485,4469,Mokhed
 27,485,4470,Naigaon (Kh)
 27,486,4474,Akarani
-27,486,4476,Navapur
-27,486,4477,Shahada
-27,486,4478,Taloda
-27,487,4480,Chandwad
 27,487,4492,Trimbak
-27,487,4493,Yeola
 27,488,4494,Bhoom
 27,488,4497,Omerga
 27,488,4498,Dharashiv
-27,489,4504,Manwat
-27,490,4519,Maval
-27,490,4522,Purandar
-27,491,4530,Mhasala
-27,492,4540,Chipalun
-27,492,4548,Sangmeshwar
-27,493,4550,Jath
-27,493,4553,Khanapur-Vita
 27,493,4558,Valva-Islampur
 27,494,4559,Jawali
-27,495,4570,Deogad
-27,495,4572,Kankavali
-27,495,4574,Malvan
-27,495,4576,Vaibhavawadi
-27,496,4586,Sangola
 27,496,4588,South Solapur
-27,497,4589,Ambernath
-27,500,4619,Babhulgaon
-27,500,4633,Zari Jamni
 27,665,4603,Wada
-28,502,4710,Kalyandrug
-28,502,4741,Tadipatri
 28,503,4786,Pulicherla H/O Reddivaripalle
 28,503,4795,Santhipuram Ho Arimuthanapalle
-28,503,4812,Yadamari
-28,504,4818,Brahmamgarimatham.
 28,504,4820,Chapadu
-28,504,4823,Chintakomma Dinne
-28,504,4837,Mydukur
 28,504,4839,Nandalur
 28,504,4848,Rajampet
-28,504,4855,Sri Avadutha Kasinayana
 28,504,4856,T.Sundupalle
 28,504,4859,Veeraballi
-28,504,4860,Veerapanayani Palle
 28,505,4884,Kapileswarapuram
 28,505,4894,Mandapeta
 28,505,4910,Rayavaram
@@ -2247,7 +1987,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 28,506,4930,Chebrole
 28,510,5104,Challapalli
 28,510,5121,Kruttivennu
-28,511,5193,Peddakadabur
 28,515,5378,Butchireddipalem
 28,515,5380,Chillakur
 28,515,5386,Gudur
@@ -2263,11 +2002,8 @@ state_lgd,district_lgd,block_lgd,lgd_name
 28,517,5496,Santhamaguluru
 28,517,5503,Ulavapadu
 28,517,5506,Voletivari Palem
-28,519,5550,Ichapuram
 28,519,5554,Kotabommili
-28,519,5555,Kotturu
 28,519,5556,L.N Peta
-28,519,5578,Vajrapukotturu
 28,521,5571,Santhakavati
 28,521,5625,Bhoghapuram
 28,523,5718,Elamanchili
@@ -2280,12 +2016,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 28,747,4898,Pamarru
 28,748,5075,Kukkunur
 28,748,5092,Velairpad
-28,748,5100,Agiripalli
 28,750,4931,Cherukupalle
-28,750,5507,Yddana Pudi
 28,751,4925,Atchempet
 28,751,4932,Chilakaluripet
-28,751,4953,Narasaraopeta
 28,751,4970,Savalyapuram
 28,751,4977,Veldurthy
 28,752,4752,Buchinadidu Khandriga
@@ -2296,18 +2029,12 @@ state_lgd,district_lgd,block_lgd,lgd_name
 28,752,4842,Penagalur
 28,752,4847,Pullampeta
 28,752,5399,Naidupeta
-28,752,5401,Ozili
 28,753,4756,Chowdepalle
 28,753,4784,Piler
 28,753,4787,Punganur
 28,753,4797,Sodam
 28,753,4798,Somala
-28,753,4851,Rayachoty
-28,754,4722,Nambulapulikunta
-28,754,4724,Obuladevarecheruvu
 28,755,5161,Dhone Alias Dronachalam
-28,755,5172,Koilakuntla
-28,755,5192,Peapully
 28,755,5196,Sirivel
 28,755,5201,Velugodu
 28,790,,Markapuram
@@ -2344,24 +2071,10 @@ state_lgd,district_lgd,block_lgd,lgd_name
 28,791,5076,Kunavaram
 28,791,5091,Vararamachandrapuram
 28,791,6829,Nellipaka
-29,524,5755,Bilagi
-29,524,7368,Guledagudda
-29,526,5764,Devanhalli
-29,526,5765,Dodballapur
-29,526,5766,Hoskote
-29,527,5773,Bylahongal
 29,527,5778,Savadathi
-29,527,7372,Kagawada
-29,527,7373,Mudalagi
 29,527,7528,Yaragatti
-29,529,5792,Humnabad
-29,529,7430,Chittaguppa
 29,529,7431,Hulasuru
-29,529,7432,Kamalanagara
-29,530,5793,Basavana Bagewadi
 29,530,5797,Sindagi
-29,530,7398,Thalikoti
-29,530,7399,Thikota
 29,530,7485,Almel
 29,531,5800,Kollegala
 29,531,7378,Hanuru
@@ -2369,31 +2082,15 @@ state_lgd,district_lgd,block_lgd,lgd_name
 29,534,7428,Mudubidare
 29,534,7498,Mulki
 29,534,7499,Ullala
-29,535,5823,Harihara
-29,537,5832,Mundaragi
 29,537,5833,Naragund
-29,537,5835,Shirahatti
-29,538,5839,Chitapur
-29,538,7408,Shabad
 29,539,5853,Sakaleshpur
-29,540,5855,Hanagal
-29,540,5858,Ranebennur
 29,541,7488,Kushalanagar
 29,541,7489,Ponnampet
 29,542,7363,K G F
-29,543,5875,Gangavathi
-29,543,5878,Yelburga
-29,544,5881,Malvalli
 29,545,7500,Saligrama
-29,546,5897,Sindhanur
-29,546,7415,Sirawara
-29,630,5866,Chikballapur
 29,630,7557,Cheluru
 29,630,7558,Manchenahalli
 29,631,7529,Harohalli
-29,635,5843,Shahapur
-29,738,5822,Harappanahalli
-29,738,7376,Kottur
 31,553,5940,Agatti
 31,553,5941,Amini
 31,553,5942,Andrott
@@ -2436,7 +2133,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 32,557,6695,Kalliasseri
 32,558,5993,Kanhangad
 32,558,5994,Kasargod
-32,558,5995,Manjeshwar
 32,558,5996,Nileshwar
 32,558,6696,Parappa
 32,558,6697,Karadka
@@ -2537,8 +2233,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,571,7477,Eriyur
 33,571,7478,Kadathur
 33,572,6142,Dindigul
-33,572,6143,Guziliamparai
-33,572,6145,Nattam
 33,572,6146,Nilakottai
 33,572,6149,Reddiyarchatiram
 33,572,6150,Shanarpatti
@@ -2556,7 +2250,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,573,6172,Thoockanaickenpalaiyam
 33,574,6177,Kanchipuram
 33,574,6179,Kunnattur
-33,574,6186,Uttiramerur
 33,574,7729,Salavakkam
 33,575,6188,Agastiswaram
 33,575,6190,Kurunthancode
@@ -2575,11 +2268,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,577,6214,Veppanapalli
 33,578,6215,Alanganallur
 33,578,6216,Chellampatti
-33,578,6217,Kallikudi
 33,578,6218,Kottampatti
 33,578,6222,Sedapatti
 33,578,6223,T.Kallupatti
-33,578,6224,Tirumangalam
 33,578,6225,Tirupparangunram
 33,579,6228,Keelaiyur
 33,579,6233,Nagappattinam
@@ -2597,13 +2288,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,580,6253,Vennandur
 33,581,6263,Veppur
 33,582,6264,Annavasal
-33,582,6265,Arantangi
 33,582,6266,Arimalam
 33,582,6267,Avadaiyarkovil
-33,582,6268,Gandaravakottai
 33,582,6270,Kunnandarkoil
-33,582,6271,Manalmelkudi
-33,582,6272,Ponnamaravati
 33,582,6274,Thiruvarankulam
 33,582,6275,Tirumayam
 33,583,6277,Bogalur
@@ -2614,25 +2301,21 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,583,6286,Tiruppullani
 33,584,6289,Ayodhiyapattinam
 33,584,6291,Idappadi
-33,584,6292,Kadaiyampatty
 33,584,6293,Kolathur
 33,584,6294,Konganapuram
 33,584,6295,Macdonalds Choultry
 33,584,6296,Mecheri
 33,584,6297,Nangavalli
 33,584,6299,Panamarathupatti
-33,584,6300,Peddanaickenpalayam
 33,584,6303,Talavasal
 33,584,6304,Taramangalam
 33,584,6305,Valapady
 33,584,6306,Veerapandi
-33,585,6309,Ilayankudi
 33,585,6311,Kallal
 33,585,6312,Kannankudi
 33,585,6314,S. Pudur
 33,585,6315,Sakkottai
 33,585,6318,Tiruppathur
-33,585,6319,Tiruppuvanam
 33,586,6320,Ammapettai
 33,586,6323,Madukkur
 33,586,6324,Orattanadu
@@ -2642,13 +2325,11 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,586,6333,Tiruvidaimarudur
 33,587,7628,Kundha
 33,587,7630,Pandalur
-33,588,6339,Bodinayakkanur
 33,588,6340,Chinnamanur
 33,588,6341,Kadamalaikundru Myladumparai
 33,588,6342,Kambam
 33,588,6345,Uttamapalaiyam
 33,589,6346,Ellapuram
-33,589,6347,Gummidipundi
 33,589,6348,Kadambathur
 33,589,6349,Minjur
 33,589,6352,Poondi
@@ -2658,19 +2339,16 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,589,6358,Tiruvelangadu
 33,589,6359,Villivakkam
 33,589,7728,Madharpakkam
-33,590,6360,Kodavasal
 33,590,6361,Koradacherry
 33,590,6362,Kottur
 33,590,6364,Muthupettai
 33,590,6366,Nidamangalam
 33,590,6368,Tirutturaippundi
 33,591,6370,Andanallur
-33,591,6372,Manachanellur
 33,591,6374,Manikandam
 33,591,6377,Pullambadi
 33,591,6378,Tattayyangarpettai
 33,591,6379,Thiruverambur
-33,591,6380,Thottiam
 33,591,6381,Turaiyur
 33,591,6382,Uppiliapuram
 33,591,6383,Vaiyampatti
@@ -2693,7 +2371,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,594,6427,Sattankulam
 33,594,6428,Srivaikundam
 33,594,6431,Udangudi
-33,595,6437,Gudiyattam
 33,595,6441,Kaniyambadi
 33,595,6447,Peranambattu
 33,596,6457,Kanai
@@ -2701,7 +2378,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,596,6459,Koliyanur
 33,596,6460,Mailam
 33,596,6461,Marakkanam
-33,596,6462,Melmalayanur
 33,596,6463,Mugaiyur
 33,596,6464,Olakkur
 33,596,6472,Vallam
@@ -2709,7 +2385,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,596,7727,Kiliyanur
 33,597,6475,Aruppukottai
 33,597,6477,Narikudi
-33,597,6478,Rajapalaiyam
 33,597,6481,Srivilliputtur
 33,610,6257,Jayamkondam
 33,610,6260,T. Palur
@@ -2721,9 +2396,7 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,634,6163,Kangayam
 33,634,6165,Kundadam
 33,634,6167,Mulanur
-33,634,6173,Uttukkuli
 33,634,6174,Vellakoil
-33,729,6456,Kalrayanhills
 33,729,6465,Rishivandiam
 33,729,6467,Thiagadurgam
 33,729,6470,Tirunavalur
@@ -2736,7 +2409,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,730,6181,Madurantakam
 33,730,6183,St.Thomas Mount
 33,730,6184,Thiruporur
-33,730,6185,Tirukkalukunram
 33,731,6435,Arakkonam
 33,731,6443,Kaveripakkam
 33,731,6449,Timiri
@@ -2752,10 +2424,8 @@ state_lgd,district_lgd,block_lgd,lgd_name
 33,733,6391,Kuruvikulam
 33,733,6393,Melaneelithanallur
 33,733,6398,Sankarankovil
-33,733,6399,Shencottah
 33,733,6402,Vasudevanallur
 33,735,6230,Kollidam
-33,735,6231,Kuttalam
 33,735,6234,Sembanar Koil
 33,735,6235,Sirkazhi
 34,598,6486,Karaikal
@@ -2779,13 +2449,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,507,4988,Khairthabad
 36,507,4995,Tirumalagiry
 36,508,7215,Karimnagar Rural I
-36,509,5069,Kallur
 36,509,5070,Kamepally
 36,509,5082,Nelakondapally
 36,509,5084,Penubally
-36,509,5086,Sathupally
-36,509,5090,Thirumalayapalem
-36,512,5217,Devarakadara
 36,512,5243,Mahbubnagar Rural
 36,512,7219,Moosapet
 36,512,7505,Mohammadabad
@@ -2797,7 +2463,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,514,5320,Chandampet
 36,514,5324,Chityala
 36,514,5331,Gundlapally (Dindi)
-36,514,5336,Kattangoor
 36,514,5355,Nidamanoor
 36,514,5357,Pedda Adiserlapally
 36,514,5365,Thipparthi
@@ -2806,11 +2471,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,516,5418,Armur
 36,516,5426,Dharpalle
 36,516,5427,Dichpalle
-36,516,5430,Jakranpalle
 36,516,5433,Kammarapalle
 36,516,5434,Kotgiri
 36,516,5439,Mortad
-36,516,5448,Sirkonda
 36,516,5451,Velpur
 36,516,5452,Yedapalle
 36,516,7587,Aloor
@@ -2819,18 +2482,13 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,516,7590,Saloora
 36,518,5230,Keshampeta
 36,518,5257,Talakondapalle
-36,518,5538,Shankarpally
 36,522,5698,Raiparthy
-36,680,4666,Mamda
 36,680,4673,Nirmal
 36,680,4681,Tanur
 36,681,5013,Jagtial
-36,681,5020,Kathalapur
-36,681,5050,Velgatoor
 36,681,7572,Bheemaram
 36,681,7573,Endapalli
 36,683,5006,Ellanthakunta
-36,685,5422,Bhiknur
 36,685,5424,Birkoor
 36,685,5437,Madnur
 36,685,5447,Sadasivanagar
@@ -2851,7 +2509,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,688,7580,Seerole
 36,689,5658,Bachannapeta
 36,689,5675,Jangaon
-36,689,5694,Palakurthi
 36,689,5697,Raghunathpalle
 36,690,5068,Julurupadu
 36,690,5079,Manugur
@@ -2860,7 +2517,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,690,5088,Tekulapally
 36,691,7502,Chowtakur
 36,691,7591,Nizampet
-36,692,5290,Nanganoor
 36,692,5661,Cheriyal
 36,692,7503,Dhoolmitta
 36,692,7592,Akbarpet- Bhoompally
@@ -2868,14 +2524,9 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,693,7281,Amarachintha
 36,693,7595,Yedula
 36,694,5203,Achampeta
-36,694,5213,Bijinapalle
 36,694,5254,Peddakothapalle
-36,694,5258,Telkapalle
-36,694,5259,Thimmajipeta
 36,694,7283,Charakonda
 36,695,5219,Dharur
-36,695,5227,Itikyal
-36,695,5246,Manopadu
 36,695,5265,Waddepalle
 36,695,7211,Rajoli
 36,695,7286,Kaloor Thimmandoddi
@@ -2886,11 +2537,7 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,696,5368,Thungathurthi
 36,696,7293,Chinthalapalem Mallareddygudem
 36,697,5352,Narayanapur
-36,697,5361,Rajapet
 36,697,5362,Ramannapeta
-36,698,5214,Bomraspeta
-36,698,5220,Doulatabad
-36,698,5524,Marpally
 36,698,5542,Yalal
 36,698,7506,Chowdapur
 36,698,7594,Dudyal
@@ -2901,7 +2548,6 @@ state_lgd,district_lgd,block_lgd,lgd_name
 36,720,5095,Wazeed
 36,720,5667,Eturnagaram
 36,720,7582,Mallampally
-36,721,5216,Damaragidda
 36,721,5250,Narva
 36,721,7585,Kothapalle
 36,721,7586,Gundumal

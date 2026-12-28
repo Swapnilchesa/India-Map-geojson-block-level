@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "as_of": "2026-04",
   "lgd_refresh": "2026-12-27",
   "feature_counts": {
@@ -10,7 +10,7 @@
   "sizes_bytes": {
     "states.json": 203610,
     "districts.json": 1762477,
-    "blocks.json": 6809712
+    "blocks.json": 6807885
   },
   "schema": {
     "states": [
@@ -49,11 +49,11 @@
   },
   "known_gaps": [
     "Four district shapes have no current LGD match. See lgd/crosswalk.csv.",
-    "2294 block shapes have no confirmed development block code.",
+    "1940 block shapes have no confirmed development block code.",
     "Boundary vintage is unchanged. See lgd/missing.csv for LGD units without a matched shape."
   ],
   "matched": {
     "districts": 776,
-    "blocks": 4509
+    "blocks": 4863
   }
 }
